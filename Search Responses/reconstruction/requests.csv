@@ -1,0 +1,37 @@
+cluster,date,filter,page,query,returned,status,total_matches
+T1_reasoning,2026-12-06,"from_publication_date:2017-01-01,language:en",1,chain-of-thought reasoning faithfulness large language models,200,200,26006
+T1_reasoning,2026-12-06,"from_publication_date:2017-01-01,language:en",2,chain-of-thought reasoning faithfulness large language models,200,200,26006
+T1_reasoning,2026-12-06,"from_publication_date:2017-01-01,language:en",3,chain-of-thought reasoning faithfulness large language models,200,200,26006
+T1_reasoning,2026-12-06,"from_publication_date:2017-01-01,language:en",1,intermediate reasoning steps evaluation large language models,200,200,131910
+T1_reasoning,2026-12-06,"from_publication_date:2017-01-01,language:en",2,intermediate reasoning steps evaluation large language models,200,200,131910
+T1_reasoning,2026-12-06,"from_publication_date:2017-01-01,language:en",3,intermediate reasoning steps evaluation large language models,200,200,131910
+T1_reasoning,2026-12-06,"from_publication_date:2017-01-01,language:en",1,self-correction reasoning large language models,200,200,139946
+T1_reasoning,2026-12-06,"from_publication_date:2017-01-01,language:en",2,self-correction reasoning large language models,200,200,139946
+T1_reasoning,2026-12-06,"from_publication_date:2017-01-01,language:en",3,self-correction reasoning large language models,200,200,139946
+T2_hallucination,2026-12-06,"from_publication_date:2017-01-01,language:en",1,hallucination factuality evaluation large language models,200,200,48657
+T2_hallucination,2026-12-06,"from_publication_date:2017-01-01,language:en",2,hallucination factuality evaluation large language models,200,200,48657
+T2_hallucination,2026-12-06,"from_publication_date:2017-01-01,language:en",3,hallucination factuality evaluation large language models,200,200,48657
+T2_hallucination,2026-12-06,"from_publication_date:2017-01-01,language:en",1,factual precision attribution citation language models,200,200,6132
+T2_hallucination,2026-12-06,"from_publication_date:2017-01-01,language:en",2,factual precision attribution citation language models,200,200,6132
+T2_hallucination,2026-12-06,"from_publication_date:2017-01-01,language:en",3,factual precision attribution citation language models,200,200,6132
+T3_evaluation,2026-12-06,"from_publication_date:2017-01-01,language:en",1,benchmark validity large language model evaluation,200,200,382940
+T3_evaluation,2026-12-06,"from_publication_date:2017-01-01,language:en",2,benchmark validity large language model evaluation,200,200,382940
+T3_evaluation,2026-12-06,"from_publication_date:2017-01-01,language:en",3,benchmark validity large language model evaluation,200,200,382940
+T3_evaluation,2026-12-06,"from_publication_date:2017-01-01,language:en",1,LLM-as-a-judge evaluation reliability,200,200,52568
+T3_evaluation,2026-12-06,"from_publication_date:2017-01-01,language:en",2,LLM-as-a-judge evaluation reliability,200,200,52568
+T3_evaluation,2026-12-06,"from_publication_date:2017-01-01,language:en",3,LLM-as-a-judge evaluation reliability,200,200,52568
+T3_evaluation,2026-12-06,"from_publication_date:2017-01-01,language:en",1,scoring protocol sensitivity language model benchmark,200,200,121776
+T3_evaluation,2026-12-06,"from_publication_date:2017-01-01,language:en",2,scoring protocol sensitivity language model benchmark,200,200,121776
+T3_evaluation,2026-12-06,"from_publication_date:2017-01-01,language:en",3,scoring protocol sensitivity language model benchmark,200,200,121776
+T4_rag,2026-12-06,"from_publication_date:2017-01-01,language:en",1,retrieval-augmented generation evaluation,200,200,202889
+T4_rag,2026-12-06,"from_publication_date:2017-01-01,language:en",2,retrieval-augmented generation evaluation,200,200,202889
+T4_rag,2026-12-06,"from_publication_date:2017-01-01,language:en",3,retrieval-augmented generation evaluation,200,200,202889
+T4_rag,2026-12-06,"from_publication_date:2017-01-01,language:en",1,retrieved context sufficiency relevance language model answers,200,200,9722
+T4_rag,2026-12-06,"from_publication_date:2017-01-01,language:en",2,retrieved context sufficiency relevance language model answers,200,200,9722
+T4_rag,2026-12-06,"from_publication_date:2017-01-01,language:en",3,retrieved context sufficiency relevance language model answers,200,200,9722
+supporting,2026-12-06,"from_publication_date:2017-01-01,language:en",1,calibration uncertainty language model evaluation,200,200,156080
+supporting,2026-12-06,"from_publication_date:2017-01-01,language:en",2,calibration uncertainty language model evaluation,200,200,156080
+supporting,2026-12-06,"from_publication_date:2017-01-01,language:en",3,calibration uncertainty language model evaluation,200,200,156080
+background,2026-12-06,"from_publication_date:2017-01-01,language:en",1,large language models survey,200,200,2013634
+background,2026-12-06,"from_publication_date:2017-01-01,language:en",2,large language models survey,200,200,2013634
+background,2026-12-06,"from_publication_date:2017-01-01,language:en",3,large language models survey,200,200,2013634

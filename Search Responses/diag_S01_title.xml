@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/hSq6Lhhhi8j1WpG/ZBr7lYTkWSM</id>
+  <title>arXiv Query: search_query=ti:"why language models hallucinate" AND au:Kalai&amp;id_list=&amp;start=0&amp;max_results=5</title>
+  <updated>2026-12-04T11:47:10Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=ti:%22why+language+models+hallucinate%22+AND+au:Kalai&amp;start=0&amp;max_results=5&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>5</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2509.04664v1</id>
+    <title>Why Language Models Hallucinate</title>
+    <updated>2025-09-04T21:26:31Z</updated>
+    <link href="https://arxiv.org/abs/2509.04664v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.04664v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Like students facing hard exam questions, large language models sometimes guess when uncertain, producing plausible yet incorrect statements instead of admitting uncertainty. Such "hallucinations" persist even in state-of-the-art systems and undermine trust. We argue that language models hallucinate because the training and evaluation procedures reward guessing over acknowledging uncertainty, and we analyze the statistical causes of hallucinations in the modern training pipeline. Hallucinations need not be mysterious -- they originate simply as errors in binary classification. If incorrect statements cannot be distinguished from facts, then hallucinations in pretrained language models will arise through natural statistical pressures. We then argue that hallucinations persist due to the way most evaluations are graded -- language models are optimized to be good test-takers, and guessing when uncertain improves test performance. This "epidemic" of penalizing uncertain responses can only be addressed through a socio-technical mitigation: modifying the scoring of existing benchmarks that are misaligned but dominate leaderboards, rather than introducing additional hallucination evaluations. This change may steer the field toward more trustworthy AI systems.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-09-04T21:26:31Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Adam Tauman Kalai</name>
+    </author>
+    <author>
+      <name>Ofir Nachum</name>
+    </author>
+    <author>
+      <name>Santosh S. Vempala</name>
+    </author>
+    <author>
+      <name>Edwin Zhang</name>
+    </author>
+  </entry>
+</feed>

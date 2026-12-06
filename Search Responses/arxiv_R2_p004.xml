@@ -1,0 +1,551 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/veLAKpkXZ8tBGteOg2d3BK+GiEw</id>
+  <title>arXiv Query: search_query=( (abs:"self-correction" OR abs:"self-verification" OR abs:"process reward model") AND (abs:"reasoning") AND (abs:"language model" OR abs:"language models") ) AND submittedDate:"201701010000 TO 202612042359"&amp;id_list=&amp;start=600&amp;max_results=200</title>
+  <updated>2026-12-04T10:54:41Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=((abs:%22self-correction%22+OR+(abs:%22self-verification%22+OR+abs:%22process+reward+model%22))+AND+(abs:%22reasoning%22+AND+(abs:%22language+model%22+OR+abs:%22language+models%22)))+AND+submittedDate:%22201701010000+TO+202612042359%22&amp;start=600&amp;max_results=200&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>200</opensearch:itemsPerPage>
+  <opensearch:totalResults>620</opensearch:totalResults>
+  <opensearch:startIndex>600</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2611.11035v1</id>
+    <title>Room to Reconsider: Reply Length Decides Whether Pushback Makes Language Models Sycophantic or Self-Correcting</title>
+    <updated>2026-11-08T00:31:21Z</updated>
+    <link href="https://arxiv.org/abs/2611.11035v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.11035v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Language models often abandon a correct answer when a user pushes back without giving a reason, and this behavior is usually studied as sycophancy to be suppressed. The same pushback, however, also leads models to revisit and sometimes repair a wrong answer. We measure both effects on multiple-choice questions from MMLU and ARC-Challenge with four open models from two families (Qwen3 1.7B, 4B and 8B, and OLMo-2 7B), reading the final answer exactly from option logits after a free-form reply. The reply budget changes the verdict. When Qwen3-4B may answer the challenge in at most 96 tokens, pushback leaves accuracy unchanged or slightly lower; with 1,024 tokens, it corrects 43% of its wrong answers and pushback raises accuracy by 5.7 points. Whether pushback helps overall follows a simple break-even rule in the cave and correction rates. Inside the model, caving can be partly predicted before the challenge: hidden states add about 0.04-0.06 AUROC over turn-1 confidence in three of our four probing runs. A probe trained only on self-correction cases predicts caving beyond confidence when replies are truncated, but not when the model can finish its reasoning. Activation steering never reduced caving selectively: where it worked, it suppressed self-correction as well. We conclude that sycophancy evaluations should allow full replies and report self-correction alongside caving.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-08T00:31:21Z</published>
+    <arxiv:comment>10 pages, 5 figures, 2 tables. Code: https://doi.org/10.5281/zenodo.24045308</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Ook Lee</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.11368v3</id>
+    <title>BiVerify: Closing the Loop Between Backward and Forward Verification for Mathematical Self-Correction</title>
+    <updated>2026-12-02T01:55:49Z</updated>
+    <link href="https://arxiv.org/abs/2611.11368v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.11368v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models (LLMs) have made substantial progress in mathematical reasoning but still produce incorrect solutions to complex problems, indicating the need for more reliable self-correction mechanisms. Mathematical self-correction typically identifies errors through verification, which can proceed backward or forward. The two directions provide complementary verification capabilities. Backward verification checks a candidate answer against the original constraints, bypassing complex intermediate reasoning, but cannot ensure correct reasoning or objective completeness. Forward verification follows the problem conditions and current solution, enabling it to locate reasoning errors and assess objective completeness, but may overlook key constraints in complex solution chains. We propose BiVerify, a dynamically scheduled framework for bidirectional mathematical verification. BiVerify begins with backward verification to screen the answer against the original constraints, followed by forward verification of the reasoning process; subsequent direction switching, state resetting, and re-verification are governed by verification outcomes. Upon failure, the system revises the candidate or verification flow until the same candidate passes both directions. We also introduce shared mathematical tools that separate logical reasoning from precise computation. We systematically evaluate BiVerify on five challenging mathematical reasoning benchmarks using multiple mainstream DeepSeek, GPT, and Gemini models. BiVerify exceeds the strongest representative public baseline evaluated in this work by 13.5 percentage points in average accuracy, with the margin reaching 31.2 percentage points on GPT. Further analysis shows that BiVerify's overall performance exceeds that of either verification direction alone.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-08T13:20:00Z</published>
+    <arxiv:comment>16 pages, 10 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Rui Zou</name>
+    </author>
+    <author>
+      <name>Xin Zhao</name>
+    </author>
+    <author>
+      <name>Mengqi Wei</name>
+    </author>
+    <author>
+      <name>Ji-Rong Wen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.18747v1</id>
+    <title>Video-as-Experience: Learning Computer Use via Audio-Visual Understanding</title>
+    <updated>2026-11-11T11:38:51Z</updated>
+    <link href="https://arxiv.org/abs/2611.18747v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.18747v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Multimodal large language models (LLMs) have enabled capable computer-use agents that perceive graphical user interfaces, reason over instructions, and execute actions. However, existing approaches to learning from video demonstrations typically convert videos into screenshot-based action trajectories, rather than directly leveraging their rich audio-visual information. We introduce VEX (Video as EXperience), a framework that uses audio-visual understanding to unify learning from external demonstrations and reflecting on an agent's own behavior. Following a watch-act-rewatch paradigm, the agent extracts procedural guidance from tutorial videos containing visual demonstrations and spoken explanations, executes tasks, and verifies its progress by rewatching its execution as video. We instantiate VEX with video-SALMONN-VEX, a 9B-scale audio-visual computer-use agent built on the video-SALMONN 2 architecture with a Qwen3.5-9B backbone. We further introduce Action-Grounded Guide Optimization (AGGO), a reinforcement learning method that optimizes video-derived guidance for downstream action prediction, and augment AgentNet, OSWorld, and CUA-Gym with over 24K real-world tutorial videos. Experiments on OSWorld and a complementary subset of CUA-Gym demonstrate consistent improvements, with video-SALMONN-VEX achieving a 22% relative increase in task success over its Qwen3.5 backbone on OSWorld. Moreover, its generated guidance improves Gemini-3.5-flash by 10% relatively on OSWorld. These results highlight the potential of audio-visual understanding as a unified interface for procedural learning and self-verification in computer-use agents.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-11T11:38:51Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Guangzhi Sun</name>
+    </author>
+    <author>
+      <name>Zhonghao Zhai</name>
+    </author>
+    <author>
+      <name>Yixuan Li</name>
+    </author>
+    <author>
+      <name>Chao Zhang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.19122v2</id>
+    <title>Agent-Guided Process Verification for Mathematical Self-Correction</title>
+    <updated>2026-12-02T02:09:22Z</updated>
+    <link href="https://arxiv.org/abs/2611.19122v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.19122v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models have made substantial progress in mathematical reasoning, yet in complex multi-step reasoning, an error at any step may propagate along an incorrect path, and the resulting solution may omit necessary branches. Existing natural-language reflection methods often struggle to locate critical errors precisely, while outcome verification typically checks only whether the available candidate answers satisfy the problem conditions and can therefore overlook necessary branches. To address these limitations, we propose Agent-Guided Process Verification (AGPV) for mathematical self-correction. AGPV decomposes the current solution into an ordered sequence of key claims, verifies them individually while invoking a shared mathematical toolbox when needed, and stops upon detecting the first error. A summarization agent converts the failure evidence into a diagnosis that guides a correction agent to re-derive the subsequent solution from that point; AGPV then adapts the next verification iteration to the revised solution. AGPV also verifies solution completeness. We further prove that AGPV guarantees solution correctness and completeness when key claims provide sufficient coverage and local verification is reliable, provided that all key claims pass verification. The implementation compresses long working contexts and reuses successful tool results within each problem. We evaluate AGPV on five challenging mathematical reasoning datasets with four models from DeepSeek, Qwen, and GPT. AGPV achieves an average accuracy of 63.8%, outperforming the strongest among the representative baselines evaluated (50.3%) by 13.5 percentage points, with higher repair coverage than the programmatic-verification baselines.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-14T03:12:46Z</published>
+    <arxiv:comment>28 pages, 7 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Rui Zou</name>
+    </author>
+    <author>
+      <name>Mengqi Wei</name>
+    </author>
+    <author>
+      <name>Xin Zhao</name>
+    </author>
+    <author>
+      <name>Ji-Rong Wen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.20755v1</id>
+    <title>GPRM: Global Perspective Process Reward Model</title>
+    <updated>2026-11-16T09:03:27Z</updated>
+    <link href="https://arxiv.org/abs/2611.20755v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.20755v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Process Reward Models (PRMs) are widely used for step-level evaluation of multi-step reasoning in large language models, but existing methods are often limited by weak historical dependency modeling and insufficient global awareness. They typically fail to leverage prior step evaluations for coherent judgment and lack visibility into subsequent reasoning, leading to suboptimal assessment of intermediate steps. To address this issue, we propose the Global Perspective Process Reward Model (GPRM), which jointly models the problem, previous reasoning steps and their evaluations, the current step, and future steps to enable history-aware and globally informed process evaluation. We further introduce a structured evaluation framework along four dimensions---look back, look ahead, self-check, and goal alignment---to assess prior consistency, future plausibility, step validity, and task alignment. Based on this framework, we construct datasets for supervised fine-tuning (SFT) and reinforcement learning (GRPO). Experiments show that, despite using less training data and smaller model sizes, GPRM outperforms strong baseline models by 7.8 and 5.4 points on PRMBench and ProcessBench, respectively. GPRM also generalizes well across tasks, surpassing the GPT-4.1 baseline on Agent Error Bench, improving strong baselines by around 4 points under test-time scaling (TTS), and achieving competitive performance on PPE.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-16T09:03:27Z</published>
+    <arxiv:comment>20 pages, 3 figures, 6 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Zifan Zhang</name>
+    </author>
+    <author>
+      <name>Zhengbo Jiao</name>
+    </author>
+    <author>
+      <name>Shaobo Wang</name>
+    </author>
+    <author>
+      <name>Jing Zhou</name>
+    </author>
+    <author>
+      <name>Guoyi Li</name>
+    </author>
+    <author>
+      <name>Jiayi Chen</name>
+    </author>
+    <author>
+      <name>Wei Wang</name>
+    </author>
+    <author>
+      <name>Bing Zhao</name>
+    </author>
+    <author>
+      <name>Cheng Fang</name>
+    </author>
+    <author>
+      <name>Xiaoxiao Xu</name>
+    </author>
+    <author>
+      <name>Hu Wei</name>
+    </author>
+    <author>
+      <name>Linfeng Zhang</name>
+    </author>
+    <author>
+      <name>Lin Qu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.23010v2</id>
+    <title>PhysScope: Agentic Multimodal Physics Reasoning with Grounded Visual Memory</title>
+    <updated>2026-11-19T15:24:25Z</updated>
+    <link href="https://arxiv.org/abs/2611.23010v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.23010v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Vision-language models (VLMs) can correctly interpret physics diagrams yet apply constraints outside the states or conditions in which they hold, causing premise errors to propagate through subsequent calculations. We introduce PhysScope, an inference-time visual harness that supports self-correction of these scope mismatches without updating model weights. PhysScope enables the model to link physical scopes directly to its visual observations and explicitly constructs derived views to support reasoning. The harness imposes explicit constraints on state distinctions, conditions, and physical scopes during model reasoning, and checks agent-proposed revisions against sources and scopes. Accepted revisions invalidate registered dependents, thereby maintaining scope-aware working memory. On PhysAlign, PhysScope achieves higher solving scores than direct solving across all six evaluated VLMs. With Gemini-3.8-flash, it outperforms Canvas-CoT by 9.34 percentage points and substantially improves solving accuracy on the out-of-distribution (OOD) PhysUniBench benchmark. Ablation studies support explicit scope management and dependency maintenance as design principles for multimodal physics reasoning agents.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-17T16:22:21Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Haoyang Liu</name>
+    </author>
+    <author>
+      <name>Kecheng Liang</name>
+    </author>
+    <author>
+      <name>Xinyu Li</name>
+    </author>
+    <author>
+      <name>Weixing Chen</name>
+    </author>
+    <author>
+      <name>Yang Liu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.25446v1</id>
+    <title>PAIR-MED: Policy-reward Alternation for Iterative Refinement in Multilingual Medical Reasoning</title>
+    <updated>2026-11-19T03:25:14Z</updated>
+    <link href="https://arxiv.org/abs/2611.25446v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.25446v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models demonstrate strong medical question-answering capabilities, yet reasoning performance remains uneven across languages. Process reward models (PRMs) provide step-level feedback for improving reasoning, but a fixed PRM may become increasingly misaligned with the trajectory distribution of an evolving policy during reinforcement learning, thereby reducing the reliability of its supervision. We propose a policy--reward alternating training framework that jointly adapts a medical PRM and optimizes a multilingual reasoning policy. Following supervised initialization, the current policy generates multilingual trajectories to update the PRM, which then provides process-level rewards for the next policy update. Medical step supervision maintains the PRM's medical foundation, while process, outcome, and language-related rewards guide policy learning. We develop multilingual medical PRMs (PAIR-PRM) and reasoning models (PAIR-MED) at 8B and 9B scales across 12 languages. On the medical subsets of Global-MMLU and MMLU-ProX, our models improve average accuracy by 3.01--7.47% over their corresponding Qwen backbones. On CUREMED-BENCH, PAIR-MED-9B improves the joint language consistency and logical accuracy metric by 12.88% and 7.45% over baselines for in-domain and out-of-domain languages. Further analyses examine PRM adaptation, multilingual reasoning quality, and the contributions of individual training components.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-19T03:25:14Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Fan Gao</name>
+    </author>
+    <author>
+      <name>Xiaohang Xu</name>
+    </author>
+    <author>
+      <name>Lang Huang</name>
+    </author>
+    <author>
+      <name>Nan Lu</name>
+    </author>
+    <author>
+      <name>Irene Li</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.25898v1</id>
+    <title>Verifiable Logic in Medical LLMs: A Critical Review of Agentic Clinical Reasoning Optimization and Neuro-Symbolic Grounding</title>
+    <updated>2026-11-19T10:49:23Z</updated>
+    <link href="https://arxiv.org/abs/2611.25898v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.25898v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Clinical large language models are usually judged by whether the final answer is right. Yet a model can reach a fluent, plausible output through invalid reasoning that static benchmarks do not detect, and confident hallucination, causally invalid inference, and spurious demographic shortcuts can pass conventional evaluation. This critical review covers four paradigms in turn: how clinical hallucination arises and why static metrics miss it; the agentic hallucination cascade, in which multi-agent and tool-augmented systems propagate and amplify early reasoning errors; process reward modeling as step-level supervision; and neuro-symbolic grounding, in which formal logic engines, ontology reasoners, and knowledge graphs place verifiable constraints on neural output. Within their encoded domains, systems with symbolic veto layers offer guarantees that hold relative to their encoded knowledge, and they report large gains on the safety measures they use. These results come from single studies, mostly in simulated or small-sample settings, and are not directly comparable with neural baselines. Process reward models remain bounded by the statistics of their training data. We propose a conceptual framework that maps each agentic failure mode to a symbolic intervention point, and we argue that clinical AI safety depends substantially on system architecture. Because current regulation emphasizes performance and does not require verification of reasoning steps, we argue that responsible certification should also audit reasoning trajectories alongside accuracy on static benchmarks.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CY" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-19T10:49:23Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Youssef ElNahas</name>
+    </author>
+    <author>
+      <name>Adel Ammar</name>
+    </author>
+    <author>
+      <name>Soumaya Chaffar</name>
+    </author>
+    <author>
+      <name>Wadii Boulila</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.30627v1</id>
+    <title>From Rewarding What Models Say to How They Think: Attention Process Reward Model for LLM Reinforcement Learning</title>
+    <updated>2026-11-23T12:57:42Z</updated>
+    <link href="https://arxiv.org/abs/2611.30627v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.30627v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Reinforcement learning (RL) has become an important component in large language models (LLMs). However, existing RL approaches focus on final outputs or textual solution trajectories, leading to coarse-grained rewards and unreliable reasoning. Such paradigms focus mainly on what the model outputs while overlooking how the model internally reasons. Therefore, can we reward how a model thinks internally rather than merely what it says? We first reveal the problem of textual reward aliasing in existing reward modeling approaches. Motivated by this, we propose the Attention Process Reward Model (APRM), which assigns internal rewards based on hidden states and attention maps to capture high-quality reasoning patterns. With only approximately 46M parameters, APRM is trained using ranking and counterfactual objectives, and its reward guides RL optimization while being periodically updated to handle distribution shifts. Integrated with representative RL methods, APRM achieved an average pass@8 gain of 2.88\%. Our results demonstrate the promise of incorporating internal reasoning signals into RL for LLMs.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-23T12:57:42Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Kairong Han</name>
+    </author>
+    <author>
+      <name>Nuanqiao Shan</name>
+    </author>
+    <author>
+      <name>Ziyu Zhao</name>
+    </author>
+    <author>
+      <name>Xinpeng Dong</name>
+    </author>
+    <author>
+      <name>Zijing Hu</name>
+    </author>
+    <author>
+      <name>Dian Jin</name>
+    </author>
+    <author>
+      <name>Leyan Deng</name>
+    </author>
+    <author>
+      <name>Junjian Ye</name>
+    </author>
+    <author>
+      <name>Lujia Pan</name>
+    </author>
+    <author>
+      <name>Fei Wu</name>
+    </author>
+    <author>
+      <name>Kun Kuang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.31228v1</id>
+    <title>Language Models Steer on Injected Uncertainty Tokens, but Fail to Self-Monitor In Situ</title>
+    <updated>2026-11-23T18:58:52Z</updated>
+    <link href="https://arxiv.org/abs/2611.31228v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.31228v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Prompting language models to verbalize stepwise numerical confidence during generation is an increasingly popular approach for triggering backtracking and error correction in agentic reasoning. This strategy presupposes two capabilities: (1) in-situ monitoring fidelity (does confidence drop when an error occurs?) and (2) downstream steering control (does an uncertainty token causally steer the model to repair its error?). We evaluated four open-weights models (Qwen2.5-7B, Llama-3.1-8B, Mistral-7B, and Phi-4, 14.7B) across 15,200 math benchmark attempts, isolating 2,017 reasoning errors within each model's capability frontier. Applying 27,568 counterfactual continuations across these failure points, we demonstrate a consistent decoupling between monitoring and control.
+  On monitoring, all four models fail to detect their own errors. Verbalized confidence does not distinguish mistake steps from sound reasoning, yielding near-chance within-position AUROCs between 0.500 and 0.561. Even at a model's first reasoning error, trajectory confidence remains saturated at 95.1% to 99.9%, with noticeable drops ($\ge 10$ points) appearing on fewer than 9% of errors in Llama and under 1.6% in the other three models. In contrast, models respond readily to external uncertainty: injecting a low-confidence tag (10%) at the error step significantly increases downstream correction across all models (+3.7 to +22.5 points over format-matched 95% certainty; all $p \le 0.0022$), reaching up to 38.5% under active rethinking instructions. However, injecting doubt onto already-correct steps causes models to discard valid reasoning, reducing solve rates by up to 22.8 points. Inference-time self-correction is thus bottlenecked by in-situ error detection rather than downstream repair capacity: models readily steer toward recovery when prompted with doubt, yet fail to self-monitor during generation.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-23T18:58:52Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Daniel Theron</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.31595v1</id>
+    <title>LUCID: Statistically Grounded Self-Correction for LLM Reasoning Evaluation</title>
+    <updated>2026-11-23T21:40:54Z</updated>
+    <link href="https://arxiv.org/abs/2611.31595v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.31595v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Cheap language-model raters grade chain-of-thought reasoning at scale, yet systematic step-rating errors can skew reasoning audits and solution rankings. We introduce LUCID (Loop for Unbiased Calibration via Inference-time Diagnosis), which pairs prompt self-correction with Design-based Supervised Learning (DSL). Without retraining or weight access, LUCID calibrates binary step ratings by aligning predicted and expert soundness rates. From a small expert-labeled set, LUCID summarizes rater bias in plain text and prompts the rater to re-grade unseen steps. For example, on PRM800K, GPT-5-mini grades too strictly, under-rating computation, verification, and late-trace steps most acutely. In one pass, LUCID shrinks GPT-5-mini's calibration gap from 7.8 to 0.9 percentage points in absolute predicted-expert rate difference. LUCID also halves false alarms (sound steps rated unsound) and lifts error-detection F1 on unsound steps by 32%. LUCID retains these gains with 1,000 diagnostic steps or overall-gap feedback alone. The loop also transfers across models and domains: it applies GPT-5-mini's bias profile to lift GLM-5.2's PRM800K accuracy, and it narrows calibration gaps for overly strict but capable raters across math, science, web, and logic benchmarks. Because prompt feedback shifts thresholds without improving class-balanced sound/unsound discrimination, LUCID filters re-grading with pre-/post-checks that skip already calibrated raters and roll back ineffective passes. Finally, we reuse that expert set with raw corpus ratings in DSL for calibration and regression debiasing, and apply DSL to pair-labeled steps for sound-step transitions. DSL's out-of-fold soundness probabilities lift best-of-K selection to match expert labels, while its doubly-robust estimators beat expert-only regression fits at small budgets and cut sound-step transition error by nearly two-thirds.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ME" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-23T21:40:54Z</published>
+    <arxiv:comment>Findings of EACL 2027</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Satiyabooshan Murugaboopathy</name>
+    </author>
+    <author>
+      <name>Adel Daoud</name>
+    </author>
+    <author>
+      <name>Connor T. Jerzak</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.33452v1</id>
+    <title>HumblePRM: Improving VLM Abstention in Ambiguous Situations through Process Reward Modeling</title>
+    <updated>2026-11-24T21:20:03Z</updated>
+    <link href="https://arxiv.org/abs/2611.33452v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.33452v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Reliable deployment of Vision Language Models (VLMs) requires that a model's expressed confidence remain grounded in what it can actually see, and that it recognize when the visual evidence is too ambiguous to commit to a confident response. Standard post-training uses outcome reward models (ORMs) that supervise only the final decision, rewarding a confident answer regardless of whether the image supports one, while existing methods either tend to detect uncertainty post-hoc or assume an objective verdict always exists. We instead split multimodal reasoning into two stages: perception, where the model must factually describe the scene, and calibration, where it must judge whether that evidence is sufficient to commit to a conclusion. We introduce HumblePRM, a lightweight process reward model (PRM) that scores each stage independently, rewarding agreement between evidence and expressed confidence rather than outcome correctness alone. Training with HumblePRM increases abstention due to uncertainty on ambiguous inputs considerably while leaving accuracy on clear images roughly unchanged. We also find that the improvement transfers to Gemma 4 E4B, a larger, popular edge model. Our findings show that process reward supervision is a promising route to VLMs with better calibrated abstention, ensuring more reliability rather than unpredictable behavior.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-24T21:20:03Z</published>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Saket Reddy</name>
+    </author>
+    <author>
+      <name>Ke Yang</name>
+    </author>
+    <author>
+      <name>ChengXiang Zhai</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.35600v1</id>
+    <title>DATUM: A System of Syntactic Kernel and Semantic Wrapper for Trustworthy LLM Spatial Reasoning</title>
+    <updated>2026-11-26T06:06:05Z</updated>
+    <link href="https://arxiv.org/abs/2611.35600v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.35600v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>AI-generated mathematical proofs can be trusted because formal kernels such as Lean verify them, but spatial reasoning has no such kernel. We present DATUM, which verifies large language model (LLM) spatial reasoning formally as a typed graph. A semantic wrapper transcribes plain-language question and reasoning into typed spatial statements and splits vague wording such as ``north of'' into explicit interpretation branches. A syntactic kernel checks each statement by fixed rules grounded in GIScience principles and, like a compiler, reports error stacktraces as typed exception reports. DATUM provides automated, reliable and human-readable verification tools of LLM generated spatial reasoning. On 585 spatial QA tasks, DATUM detects wrong conclusions with F1 0.95 at 85--87\% coverage, against 0.44--0.81 for existing LLM-as-judge baselines. DATUM's exception reports also enables LLM self-correction, fixing 103 out of 124 reasoning errors, against 72--84 for baselines.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-26T06:06:05Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Zhangyu Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.35669v1</id>
+    <title>Behavioral Traits as Privileged Supervision for Self-Distilled Reasoning</title>
+    <updated>2026-11-26T07:20:04Z</updated>
+    <link href="https://arxiv.org/abs/2611.35669v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.35669v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Behavioral traits are commonly studied as alignment targets for large language models. These general dispositions also shape how models approach reasoning and problem solving, motivating their use as reusable teaching principles. We propose trait-guided on-policy self-distillation ($τ$-OPSD), which converts behavioral traits into privileged supervision for reasoning. A trait-conditioned self-teacher provides dense token-level guidance on student-generated trajectories, enabling the student to learn from these qualities without retaining trait instructions at inference. We instantiate the framework with truthfulness, encouraging justified inference, uncertainty checking, and self-correction. To adapt this guidance, $τ$-OPSD uses hard-sample learning to provide local-progress instructions for budget-exhausted trajectories and an outcome-aware stance gate to reinforce, suppress, or exclude supervision according to its consistency with task outcomes. Reference answers are used only for verification and never enter the teacher context. Across Qwen3 models from 1.7B to 8B, $τ$-OPSD leads the compared methods in average math accuracy and improves abstention under insufficient evidence. Gains with additional behavioral traits, including planning and exploration, demonstrate that the framework generalizes beyond truthfulness.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-26T07:20:04Z</published>
+    <arxiv:comment>29 pages, 9 figures, 11 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Fulin Lin</name>
+    </author>
+    <author>
+      <name>Yunkun Xu</name>
+    </author>
+    <author>
+      <name>Yang Ye</name>
+    </author>
+    <author>
+      <name>Mengtian Wu</name>
+    </author>
+    <author>
+      <name>Tingyu Xie</name>
+    </author>
+    <author>
+      <name>Jian Dong</name>
+    </author>
+    <author>
+      <name>Hao Jiang</name>
+    </author>
+    <author>
+      <name>Chong Chen</name>
+    </author>
+    <author>
+      <name>Hongwei Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.36182v1</id>
+    <title>Automating Domain Model Generation and Refinements for LLM-Symbolic Planning via Semantic-Enriched Agentic Framework</title>
+    <updated>2026-11-26T14:43:00Z</updated>
+    <link href="https://arxiv.org/abs/2611.36182v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.36182v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Symbolic planning is a solid AI research and application field, which relies on well-defined domain models typically represented in the PDDL planning domain definition language. Automatic construction of such domain models remains a challenging task. Recent advances in large language models (LLMs) have identified the importance of symbolic planning in LLM reasoning, and motivated LLM-symbolic planning as a means to generate PDDL domain models from natural language descriptions. However, due to the semantic ambiguity and the limited self-verification capabilities of current LLMs, existing approaches mainly depend on predefined predicate sets, ground-truth domain models, or human feedback, and may produce syntactically incorrect or semantically inconsistent domain models. To address these limitations, in this paper, we propose a semantic-enriched agentic framework LLM-DMGR to automate domain model generation and refinements for LLM-symbolic planning. Our framework first extracts structured semantic knowledge from concise descriptions of domain actions to enrich LLM-based domain model generation. It then performs action-level refinement to detect syntactic errors and semantic inconsistencies in an action-by-action manner. It further applies plan-level agentic refinement, where each LLM agent utilizes planner feedback to coordinate the refinement process via multi-agent collaboration. Experiments on ten planning domains demonstrate that our approach substantially improves problem-solving rate over representative baselines, highlighting its effectiveness in enhancing domain model generation and refinements, and LLM-based planning.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-26T14:43:00Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Xuelong Liu</name>
+    </author>
+    <author>
+      <name>Jiahao Zhao</name>
+    </author>
+    <author>
+      <name>Qingchao Kong</name>
+    </author>
+    <author>
+      <name>Wenji Mao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.36629v1</id>
+    <title>Config But Verify! ReGeNet: A Reflective Multi-Agent Framework for Multimodal Intent-Based Networking</title>
+    <updated>2026-11-26T20:36:42Z</updated>
+    <link href="https://arxiv.org/abs/2611.36629v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.36629v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Communication network engineering in enterprise environments is complex and error-prone, since configuration mistakes or overlooked topology changes can disrupt operations and introduce security risks. Automation research has mainly targeted textual, device-level configuration, giving less attention to topology updates. Recent intent-based networking (IBN) approaches use large language models (LLMs) to simplify network engineering, and best practice recommends automated verification to reduce erroneous or hallucinated outputs; existing verification mainly analyzes device configurations, overlooking topology-level intents needed for holistic frameworks. We introduce Reflective-GeNet (ReGeNet), a multi-agent network copilot with a self-verification loop that reduces LLM-induced errors, extending GeNet, a multimodal copilot interpreting device configurations and visual diagrams to modify networks per user intent. Experiments with nine LLMs on topology image interpretation show GPT-4.1-mini and o4-mini outperform vision-oriented LLMs; verification mainly benefits non-reasoning models, letting an efficient one match a costlier reasoning model, while reasoning models gain only marginally. Evaluations on a Cisco-inspired multimodal IBN benchmark from GNS3Vault certification-style exercises show ReGeNet improves reliability and trustworthiness, though these scenarios do not fully capture the scale, heterogeneity, and constraints of production networks. Beyond ReGeNet, this work contributes a failure taxonomy of multimodal LLM-based IBN systems and a scalability characterization of LLM topology understanding across networks of up to 750 nodes.</summary>
+    <category term="cs.NI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-26T20:36:42Z</published>
+    <arxiv:comment>22 pages, including appendix</arxiv:comment>
+    <arxiv:primary_category term="cs.NI"/>
+    <author>
+      <name>Aviram Zilberman</name>
+    </author>
+    <author>
+      <name>Rubin Krief</name>
+    </author>
+    <author>
+      <name>Abed Showgan</name>
+    </author>
+    <author>
+      <name>Andres Murillo</name>
+    </author>
+    <author>
+      <name>Ortal Lavi</name>
+    </author>
+    <author>
+      <name>Motoyoshi Sekiya</name>
+    </author>
+    <author>
+      <name>Beni Ifland</name>
+    </author>
+    <author>
+      <name>Asaf Shabtai</name>
+    </author>
+    <author>
+      <name>Yuval Elovici</name>
+    </author>
+    <author>
+      <name>Rami Puzis</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.37877v1</id>
+    <title>EchoMERIT: Unifying Clinical Experience, Tool Correction, and Deterministic Verification for Echocardiography Agents</title>
+    <updated>2026-11-27T18:31:14Z</updated>
+    <link href="https://arxiv.org/abs/2611.37877v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.37877v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Quantitative echocardiography requires synthesizing multiple cine views, executing guideline equations, and deferring when an exam cannot support a query. Multimodal large language models answer coarse visual questions, but end-to-end measurement regression and formula chaining remain unreliable. Tool-augmented agents delegate measurement to specialist cardiac encoders, yet frozen encoders drift and conflict unnoticed, clinical experience is rarely reusable across planners, and stochastic LLM critics miss deterministic execution errors. We present EchoMERIT (Memory-Enhanced Reasoning with Integrated Tool Verification), a closed-loop echocardiography agent framework with three components. An asymmetric deterministic verification harness audits tool outputs, physiological consistency, formulas, units, and evidence citations through bounded self-correction, refuses out-of-scope queries, and supplies process signals for policy learning, all without an auxiliary verifier LLM. Embedded in the harness, attribution-conditioned visual error calibration (Attr-Corr) pairs frozen-encoder gradient attribution maps with raw predictions to correct residual errors without retraining foundation models. A read-only clinical experience memory distills calibration priors and workflow playbooks offline. On a four-scope benchmark we construct from MIMIC-IV-Echo and EchoNet, these modules improve local and frontier planners without weight updates; with verification-guided training, an 8B planner rises from 56.6% to 70.3% concept-grounded Study accuracy, matching frontier configurations, while invalid tool calls drop from 0.56 to 0.01 per query. On EchoNet-Dynamic, Attr-Corr outperforms scalar and shuffled-attribution controls and reduces ejection-fraction error 5.2 times more than LoRA-tuned VLMs. EchoMERIT further generalizes to held-out tasks while reliably refusing unsupported queries.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-27T18:31:14Z</published>
+    <arxiv:comment>19 pages, 5 figures, including appendices. Project repository: https://github.com/xy-liang22/EchoMERIT</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Xinyue Liang</name>
+    </author>
+    <author>
+      <name>Yue Zhou</name>
+    </author>
+    <author>
+      <name>Dianye Huang</name>
+    </author>
+    <author>
+      <name>Zhongliang Jiang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.00480v1</id>
+    <title>Learning to Redirect and Stop: Self-Teaching Control for Reasoning Models</title>
+    <updated>2026-11-30T22:35:53Z</updated>
+    <link href="https://arxiv.org/abs/2612.00480v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.00480v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models (LLMs) have demonstrated strong reasoning capabilities through extended chain-of-thought generation, yet they may take suboptimal directions at critical reasoning transitions or continue reasoning after a correct answer has already emerged. We introduce Self-teaching Decision and Exit for Reasoning (SeDER), a lightweight framework that adaptively controls both the direction and length of reasoning while keeping the underlying language model frozen. At its core, a decision-token head selectively intervenes at uncertain reasoning transitions. Using successful rollouts generated by the base model itself, we construct counterfactual alternatives and evaluate them based on their compatibility with successful continuations and stability under short stochastic rollouts. The resulting utility differences yield weighted pairwise preferences for training the decision-token head to rerank plausible reasoning operators, without requiring a stronger teacher, a separate process reward model, or reinforcement learning. We further incorporate a lightweight stopping head that terminates reasoning once a sufficient solution has been reached. Experiments across multiple reasoning benchmarks with DeepSeek-R1-Distill-Qwen-1.5B and 7B demonstrate consistent accuracy improvements while substantially reducing reasoning length. SeDER achieves the highest accuracy among the evaluated baselines across all benchmarks, while ablation studies validate the effectiveness of its utility construction and selective intervention strategy.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-30T22:35:53Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Ke Wang</name>
+    </author>
+    <author>
+      <name>Xiaoyi Wang</name>
+    </author>
+    <author>
+      <name>Linwei Hu</name>
+    </author>
+    <author>
+      <name>Freddy Lecue</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.00686v1</id>
+    <title>LASSI-Verify: Adaptive Empirical Verification of LLM-Generated Parallel Scientific Code Transformations</title>
+    <updated>2026-12-01T01:30:16Z</updated>
+    <link href="https://arxiv.org/abs/2612.00686v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.00686v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models transform parallel scientific code faster than humans can review. Existing pipelines accept transformations that compile, run, and satisfy an LLM judge, none of which provides evidence for behavior preservation, while whole-program formal proof remains impractical for kernels lacking formal specifications. We present LASSI-Verify, a work-in-progress adaptive empirical verification framework treating the source's observable behavior as its specification and grounding acceptance in three tiers: invariant assertions, observational equivalence, and metamorphic relations. A seeded witness chain, added after observing LLMs delete timed work to fabricate speedups, supplies iteration-integrity evidence toward operational equivalence, and every failure doubles as a repair signal. Because a verifier must itself be verified, we grade benchmark checks before trusting them as oracles. In preliminary results, the framework rejected all 13 oracle-detected defects across 350 self-corrected variants of 16 HeCBench CUDA kernels, while an LLM judge, reasoning over code text and output rather than executed state, accepted three.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.PL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-01T01:30:16Z</published>
+    <arxiv:comment>12 pages, 2 figures, accepted to Correctness '26</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Matthew T. Dearing</name>
+    </author>
+    <author>
+      <name>Xingfu Wu</name>
+    </author>
+    <author>
+      <name>Zhiling Lan</name>
+    </author>
+    <author>
+      <name>Valerie Taylor</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.03069v1</id>
+    <title>From Self-Correction to Self-Evolution: Agentic Test-Time Learning for Mathematical Reasoning</title>
+    <updated>2026-12-02T03:27:36Z</updated>
+    <link href="https://arxiv.org/abs/2612.03069v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.03069v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recent advances in self-correction (SC) and recursive self-improvement (RSI) offer new ways to improve large language models' reasoning. A natural approach is to accumulate correction experience as reusable skills to guide subsequent problem solving. To this end, we propose SC2SE (Self-Correction to Self-Evolution), an agentic test-time learning framework for mathematical reasoning. With model parameters frozen and without requiring ground-truth answers as learning feedback, SC2SE learns from its own verification and revision experience through four collaborating agents for problem solving, stepwise correction, skill evolution, and role calibration. These agents distill correction experience into skills; role calibration checks each skill's suitability for the solver role before and after skill aggregation, turning diagnoses of existing solutions into actionable guidance for subsequent problem solving. Updated skills guide the next round of problem solving, and new answers undergo further verification and correction, forming a test-time self-evolution loop: correction $\rightarrow$ skill accumulation $\rightarrow$ skill-assisted answering $\rightarrow$ further correction. We conduct same-pool evaluation on four mainstream large language models and five public mathematics datasets. The results show that skill-assisted initial answers achieve higher mean accuracy (ACC) than the compared RSI baselines; with further correction, SC2SE improves mean ACC by 14.3 percentage points over the highest mean ACC among the compared baselines. Together with component comparisons and process case studies, these results support the complementary roles of self-correction and skill accumulation: correction provides experience for skill learning, while accumulated skills support subsequent problem solving and revision.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-02T03:27:36Z</published>
+    <arxiv:comment>31 pages, 11 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Rui Zou</name>
+    </author>
+    <author>
+      <name>Yutao Zhu</name>
+    </author>
+    <author>
+      <name>Mengqi Wei</name>
+    </author>
+    <author>
+      <name>Ji-Rong Wen</name>
+    </author>
+  </entry>
+</feed>

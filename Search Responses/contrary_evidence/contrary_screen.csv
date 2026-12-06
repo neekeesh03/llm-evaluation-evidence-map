@@ -1,0 +1,15 @@
+arxiv_id,claim,title,abstract_finding,coding
+2512.23032,C1,Is Chain-of-Thought Really Not Explainability? Chain-of-Thought Can Be Faithful without Hint Verbalization,Many chains labelled unfaithful by the hint-omission metric are judged faithful by other metrics; larger token budgets raise verbalization,contrary-conditional
+2609.25366,C1,From Decorative to Load-Bearing: Task Difficulty Shapes the Causal Role of Chain-of-Thought,Whether the written chain constrains the answer depends on task difficulty,contrary-conditional
+2610.37070,C1,Correctness Conditioning as Selection in Chain-of-Thought Faithfulness Evaluation,Restricting faithfulness evaluation to correctly answered items shifts the measured gap,contrary-conditional
+2502.15025,C3,Is Relevance Propagated from Retriever to Generator in RAG?,Small positive correlation between relevance and utility that decreases with context size,contrary-conditional
+2509.04013,C4,On Robustness and Reliability of Benchmark-Based Evaluation of LLMs,Rankings stay relatively stable under paraphrase while absolute scores fall,contrary-conditional
+2311.17295,C4,Elo Uncovered: Robustness and Best Practices in Language Model Evaluation,Elo-based rankings violate reliability and transitivity axioms,consistent
+2504.07086,C4,A Sober Look at Progress in Language Model Reasoning: Pitfalls and Paths to Reproducibility,Reasoning benchmark results are sensitive to decoding settings seeds and prompt format,consistent
+2609.37469,C3,Relevance Is Not Sufficient Evidence: Detecting Evidence Gaps Before Generation in RAG,Generators answer 40.0-99.3% of insufficient-evidence questions,consistent
+2606.30814,C4,When Calibration Rankings Reverse: Accuracy-Controlled Evaluation for Fair Comparison of LLMs,Calibration rankings change once accuracy is controlled,consistent
+2509.21557,C2,Generation-Time vs. Post-hoc Citation: A Holistic Evaluation of LLM Attribution,Trade-off between coverage and citation correctness across two citation paradigms,neutral
+2410.11217,C2,On the Capacity of Citation Generation by Large Language Models,Evaluates correctness and citation quality and proposes a refinement method,neutral
+2601.14546,C3,Predicting Retrieval Utility and Answer Quality in Retrieval-Augmented Generation,Predicts utility from retriever and reader features; no direct test of the relevance-utility link in the abstract,neutral
+2403.19216,C3,Are Large Language Models Good at Utility Judgments?,Benchmarks LLM utility judgments of passages,neutral
+2508.05452,C4,LLMEval-Fair: A Large-Scale Longitudinal Study on Robust and Fair Evaluation of Large Language Models,Dynamic evaluation framework; no test of protocol sensitivity in the abstract,neutral
