@@ -40,7 +40,7 @@ layout and, for some steps, source full texts that are not redistributed here; t
 Extraction and coding were AI-assisted, and extraction was not independently duplicated. Every extracted value was then checked by an author
 (see the verification files and deviation D10). Script location of 484 values confirms occurrence in the cited text only.
 
-GitHub repository: [GitHub repository URL]. Zenodo DOI: [Zenodo DOI].
+GitHub repository: https://github.com/neekeesh03/llm-evaluation-evidence-map. Zenodo (version 1.0.0): https://doi.org/10.5281/zenodo.24896327 (new version of the earlier record 10.5281/zenodo.22023920).
 
 Authors: Nikesh Lagun and Rajesh Kumar (equal contribution), Kushal Budha and Waqar Ali (corresponding author,
 waali@kean.edu). `CITATION.cff` says how to cite this package; `.zenodo.json` holds the Zenodo record metadata.
