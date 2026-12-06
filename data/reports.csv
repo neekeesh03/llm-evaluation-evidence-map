@@ -1,0 +1,92 @@
+study_id,report,identifier,local_file,sha256,note
+FINAL-001,Journal Article,https://doi.org/10.3390/ai6090226,references/1.pdf,a5b272d62a375b77263df4d12d2db33f176799a8c22886e2b5720ac6c7742d0b,
+FINAL-002,Preprint,https://doi.org/10.48550/arxiv.2405.06683,references/2.pdf,96841ce58e829ae9a06439ea0d2c024bb490bf382867d98f90b2fc388686022b,
+FINAL-003,Preprint,https://doi.org/10.20944/preprints202507.1289.v2,references/3.pdf,68042153420c63a81f323af98217b9daf255bfccbe161fdf1a30316f092f7604,
+FINAL-004,Preprint,https://doi.org/10.48550/arxiv.2506.14641,references/4.pdf,53b48e4675d3c9897fb2c2e0919f2129e2600be8628e3a7269fba66e4b4c8ef5,
+FINAL-005,Preprint,https://doi.org/10.48550/arxiv.2502.17216,references/5.pdf,a2775853811102ccd64e2e6f94d7e225cd7fb4ecd6fbfb01d9732211962048bd,
+FINAL-006,Preprint,https://doi.org/10.48550/arxiv.2507.18442,references/6.pdf,2043c36e437d428d24cd6646aad1433417eb110cdffc4a91bfe69591c812ca32,
+FINAL-007,Preprint,https://doi.org/10.48550/arxiv.2410.19485,references/7.pdf,a393741cdc87f43854d10a674c0f61909859a6cc6a240fbab2caf345e35b95f5,
+FINAL-008,Preprint,https://doi.org/10.48550/arxiv.2509.01476,references/8.pdf,df333c398be25b82060d2d4be333e433adaeb4ede1b3ddb980d5e52775eeb4e4,
+FINAL-009,Preprint,https://doi.org/10.48550/arxiv.2312.10997,references/9.pdf,396a0fadeb4cd40f5c8ccc36b73a0815f6cb4d7f6bfa53b6c48c1f9aba7c7e02,
+FINAL-010,Journal Article,https://doi.org/10.1162/tacl_a_00605,references/10.pdf,f362315850daf675ec3e72c42adab8f9356a6c6b478a118cc569590e1c62b70f,
+FINAL-011,Journal Article,https://doi.org/10.1609/aaai.v38i16.29728,references/11.pdf,cbabe586b43efcf21ad1801117fa959032dee5cdb9ca4f0e80ba038a762a0c97,
+FINAL-012,Journal Article,https://doi.org/10.18653/v1/2023.findings-emnlp.123,references/12.pdf,64cde79fc8d00d0cb4240d71885fcce94ead34e61612f5effca41318cfb148bc,
+FINAL-013,Journal Article,https://doi.org/10.3390/medicina60030445,references/13.pdf,73a15c2948a47f0581b34296443be513e579a0a439265695cd9eb0c351b13270,
+FINAL-014,Journal Article,https://doi.org/10.1109/tai.2023.3332837,references/14.pdf,6bb3963743295322026fa4eac6e056e45e96f9a9fcbba048af6fe29649846e28,
+FINAL-015,Preprint,https://doi.org/10.48550/arxiv.2304.07327,references/15.pdf,5ab012e9839b32efacd7eb1bca89ca7c6d29e49d9a6b8d23d23ea97a6916d62f,
+FINAL-016,Journal Article,https://doi.org/10.1145/3626772.3657957,references/16.pdf,61038714c72045524d4168940f07096766139bbe5962cdc6a88d75747a15bc6d,
+FINAL-017,Journal Article,https://doi.org/10.1016/j.nlp.2023.100032,references/17.pdf,a4386412980e01313a4ad096ec6af742d2fb5ffd85b03d14b41ce259bd51b847,
+FINAL-018,Preprint,https://doi.org/10.48550/arxiv.2308.05374,references/18.pdf,4d48bec4d89a8a7d776ea049997d14e7f25cee09b10bfc935857aa6fe4bace7c,
+FINAL-019,Journal Article,https://doi.org/10.1016/j.jii.2025.100807,references/19.pdf,61568c44bfe8582854ca14c185cafb9e2cf993e0186145ccab540b3851f46c69,
+FINAL-020,Journal Article,https://doi.org/10.1145/3696410.3714892,references/20.pdf,c10d4fff7c6ba2b57df7241218f82c278cd1dadcbcfd8b0f0f717d71a6fd8029,
+FINAL-021,Journal Article,https://doi.org/10.1145/3626772.3657760,references/21.pdf,bdb969343899db0f0671384cde48e558a4b6be7115f4044d5decf97f429578fd,
+FINAL-022,Journal Article,https://doi.org/10.1609/aaai.v38i17.29872,references/22.pdf,2eb57483c3cdd0e686350c4eb373b246887a0d4a68968d59f78e073b3bee2638,
+FINAL-023,Journal Article,https://doi.org/10.3390/electronics14112102,references/23.pdf,14dc54365a59476f1484e6285b1ce1bb296745df92e1e973264580446fcac109,
+FINAL-024,Preprint,https://doi.org/10.48550/arxiv.2310.04959,references/24.pdf,a13885df983a33be388a658ac784b32ed8dbc20f08558e24ab990ffc2228b748,
+FINAL-025,Journal Article,https://doi.org/10.1038/s41746-025-01802-z,references/25.pdf,5e2eb5a1c5438fa42c97cbc76bfbfe6b33d187646dc081137845f72206780c13,
+FINAL-026,Preprint,https://doi.org/10.48550/arxiv.2501.09136,references/26.pdf,e1041580a2fecec215b203f5232d558cd6e2802af3d4f5f04fe8bff5080460f8,
+FINAL-027,Preprint,https://doi.org/10.48550/arxiv.2410.12837,references/27.pdf,0e0ea3430c2cba9a8f5dd06e17581e7cdaa42184130b69ff733a5ff9fc6a37db,
+FINAL-028,Preprint,https://doi.org/10.48550/arxiv.2410.05779,references/28.pdf,bd72eebf611df1366b251c16ce4eac7aac699e519783c586feb2c5c43899347a,
+FINAL-029,Journal Article,https://doi.org/10.1109/fllm63129.2024.10852457,references/29.pdf,1725cb57677a1f3c351e74e3f264758fe767e1824f2c66f7e98316138ddeef2c,
+FINAL-030,Preprint,https://doi.org/10.48550/arxiv.2310.16436,references/30.pdf,a3680fb0c7fadea27e848c24481d8a059b9c52d989bd700450168c35457e21be,
+FINAL-031,Journal Article,https://doi.org/10.1609/aaai.v39i24.34743,references/31.pdf,ed15b07e33cd35e09ee9faea9d840876ef444d36bc3fed01d4f94bf18150bd12,
+FINAL-032,Journal Article,https://doi.org/10.1609/aaai.v39i26.34975,references/32.pdf,6af43a741ad87f435f30432c5d4200a58804d68be2fec945c888f963b0cb4e60,
+FINAL-033,Journal Article,https://doi.org/10.1609/aaaiss.v4i1.31798,references/33.pdf,2c5bf5b0221c8cbcf2de79d68091b80178a339c581068d2e4811f573a27498b8,
+FINAL-034,Preprint,https://doi.org/10.48550/arxiv.2501.13958,references/34.pdf,f3875a5ede83c9816de8c79ec5d2bb2469d3c37319d664ed393c295dfa6ec7ad,
+FINAL-035,Preprint,https://doi.org/10.48550/arxiv.2407.11005,references/35.pdf,16aace98845b357ad8285d88e2277b4f878b44a7498817454230a114a2d71d92,
+FINAL-036,Journal Article,https://doi.org/10.1609/aaai.v39i24.34793,references/36.pdf,00508fa74ddad11790b74d04b5a242b88f8aa0984fd5695dc2d269d7fc3c56a8,
+FINAL-037,Journal Article,https://doi.org/10.54097/364hex16,references/37.pdf,4c5141c3f5bf7f8ddc36a24b2adaad32294ba4e17769ab36d9542a79b1051fb8,
+FINAL-038,Journal Article,https://doi.org/10.1609/aaai.v39i24.34716,references/38.pdf,0147c47dac221c0a7140da4ec946c7e8e7a52e36cd2b5dc95b227572f0c0cde7,
+FINAL-039,Preprint,https://doi.org/10.48550/arxiv.2410.01952,references/39.pdf,9dce78518fb1617fc9d11c7db8dd49a0ebd4f32d2c01e5ea085107eaaf820009,
+FINAL-040,Preprint,https://doi.org/10.48550/arxiv.2504.02111,references/40.pdf,0cfd3761fde11df82e4b15df0297e92d373a28568dfdc6aff41873f5a7a3485b,
+FINAL-041,Journal Article,https://doi.org/10.1609/aaai.v39i23.34664,references/41.pdf,72ec5250758540464ed6a21a256dfc4c7aef4f0faa89f3f27e9ef264687d02c3,
+FINAL-042,Preprint,https://doi.org/10.48550/arxiv.2308.10855,references/42.pdf,7a91694a6d383f4a342e1bdf5244062f2ed37825c830f47d234151c540a94b06,
+FINAL-043,Preprint,https://doi.org/10.5281/zenodo.19631129,references/43.pdf,768bd8298e26118e19d0e97c25066fdf94f854c222d69f64e05125769a0f94a2,file content is arXiv 2510.24476 (a different paper); record not verifiable locally
+FINAL-044,Preprint,https://doi.org/10.48550/arxiv.2505.23433,references/44.pdf,45366ef47f7cd88c4dc45a61de3f1889ac8182c91fae482cb6aef483bcfe7a0e,
+FINAL-045,Preprint,https://openalex.org/W4416083863,references/45.pdf,141d78cfca371e349d412b926992e56f229c2e4ca1ddefc63ff81d6a53725079,
+FINAL-046,Preprint,https://doi.org/10.48550/arxiv.2503.10497,references/46.pdf,b171ff829bfbb567974812dfebb860a63df7f756daf5662c7a1b659df76833bd,
+FINAL-047,Preprint,https://doi.org/10.48550/arxiv.2412.15298,references/47.pdf,9a7960db503f18342a0b9d7c9bb35550fc23e9271b8d15f8c99c1e0b66044cdc,
+FINAL-048,Preprint,https://doi.org/10.48550/arxiv.2507.10073,references/48.pdf,89815d56adab437d853fc816d7b5ce1ad9eb494a174458c24f9b60c672b57e3e,
+FINAL-049,Preprint,https://doi.org/10.48550/arxiv.2407.21072,references/49.pdf,046d598984d5437e2fe728377d9e384ce71bf71e84631930a2d09b2bc734385e,
+FINAL-050,Preprint,https://doi.org/10.48550/arxiv.2504.21303,references/50.pdf,75ea70d4c6b79d645af5a8e3980a54e3c1c5771f3e6688fe0ad6312dfbe34b1b,
+FINAL-051,Journal Article,https://doi.org/10.1109/tnnls.2025.3644134,references/51.pdf,dad9a7c3b1d852bbb618429ad60fcf82f909dfd578fe14e0c57dd766d63abc21,
+FINAL-052,Preprint,https://doi.org/10.48550/arxiv.2510.02712,references/52.pdf,0e41a28d15dff1285eeeacc17e97b846f8ae40f0d0e61dad4be274d6ab05df03,
+FINAL-053,Preprint,https://doi.org/10.48550/arxiv.2510.06430,references/53.pdf,c27077ca75d7259140afa1508d2bc84ce3fa7caa02185257619c7b51e023d6d2,
+FINAL-054,Preprint,https://doi.org/10.48550/arxiv.2504.17565,references/54.pdf,734283e03f08952357ea8f63293123516b23953618e238ef366725a6a20cd81c,
+FINAL-055,Preprint,https://doi.org/10.48550/arxiv.2412.06394,references/55.pdf,c296fae7889e952831c1bca138b7ff2f030392609b2c004d34bd51d9e0d924ab,
+FINAL-056,Preprint,https://doi.org/10.48550/arxiv.2504.19093,references/56.pdf,8d6054eeb61229f3f04ff0f2fd56560a3d594c300e009d38e03a3595c61f27f6,
+FINAL-057,Preprint,https://doi.org/10.48550/arxiv.2505.16368,references/57.pdf,cb161f5bc4ce03dc7e4e268e1998150e5d7f589db4fc2ba6211b13d47e4c1b6f,
+FINAL-058,Preprint,https://doi.org/10.48550/arxiv.2502.16268,references/58.pdf,b75385bd8395163684a8ba8d98c129f9e93accd8e60f5ed02e87bfd5ea4ffdf4,
+FINAL-059,Preprint,https://doi.org/10.48550/arxiv.2412.18011,references/59.pdf,70e21b4e98af8cd0532bed703d3bb0752c599712eab73d8e80cae6564daf50f8,
+FINAL-060,Preprint,https://doi.org/10.48550/arxiv.2311.09358,references/60.pdf,b655afa0297cdf5032ccba1c52566239b0a461ec75894a2cceb54ef6b918b2c1,
+FINAL-061,Preprint,https://doi.org/10.48550/arxiv.2504.00573,references/61.pdf,6c675c7c20bff62d66051bad0a8647b904d09163564206aa40304a4706baa3a9,
+FINAL-062,Conference Paper,10.48550/arXiv.2201.11903,references/62.pdf,7d9f878c23b460e4566aa4ec9201b1abfb3b8faefb2b1356e411cb90fef72a12,
+FINAL-063,Conference Paper,10.18653/v1/2022.acl-long.229,references/63.pdf,6e86175861d24d075bbd8fec987cbdabd0d6332700b001a1ccf335fa72f541b2,
+FINAL-064,Conference Paper,10.48550/arXiv.2005.11401,references/64.pdf,23e3249e9a1e75418d82efecab0ea8c4d033b89c93742f63208d47ce01f21233,
+FINAL-065,Conference Paper,10.48550/arXiv.2310.01848,references/65.pdf,15e1731e255ec6b217792a1e077926807da77e8e46b69e6c57dda30d67794761,
+FINAL-066,Conference Paper,10.48550/arXiv.1706.03762,references/66.pdf,bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697,
+FINAL-067,Conference Paper,10.18653/v1/2023.emnlp-main.741,references/67.pdf,8486fe22a15aaf3fe2e1d7043d169000600205dde9c601c9fd31c0dd6f7380e9,
+FINAL-068,Conference Paper,10.48550/arXiv.2005.14165,references/68.pdf,97fd272f1fdfc18677462d0292f5fbf26ca86b4d1b485c2dba03269b643a0e83,
+FINAL-069,Conference Paper,10.48550/arXiv.2306.09678,references/69.pdf,13d4293ad3146ec3e612351693e4036758bd83a7ec1b0f5decff7454db2c8022,file is Denison et al. 2024 (arXiv 2406.10162); historical map cites it as Perez et al. 2023
+FINAL-070,Journal Article,10.1145/3571730,references/70.pdf,2c095a109c69d3971bf6c3c00bee31b632d28e5063a78a57190e38c8fe4d04e4,
+FINAL-071,Journal Article,10.48550/arXiv.2310.19736,references/71.pdf,69642dc672d8550c7d7aa6756116789e8372126f4a4a2dc8177480288e481575,
+FINAL-072,Conference Paper,10.48550/arXiv.2203.02155,references/72.pdf,c1984bb50a5b90fddb895fdc3a0f72e5bc977148c9f63ef6040cbe7a3e1f0d98,
+FINAL-073,Journal Article,10.48550/arXiv.2001.08361,references/73.pdf,a41bd7877fd1a6bcbba096b2619618bd2f90e02488f2365644903eb2f7c6a494,
+FINAL-074,Conference Paper,10.48550/arXiv.2310.11511,references/74.pdf,d9eaa1398abac0df67a9d0933a5bf8b6d9d83d2e72da2a486073cd842dd52978,
+FINAL-075,Conference Paper,10.18653/v1/2023.findings-acl.824,references/75.pdf,168f6fff020e9fde7563905f69e6a59d0648f195f48820d52c83c7adfaee18ec,
+FINAL-076,Journal Article,10.1162/tacl_a_00638,references/76.pdf,653b29619eae2ae4b361d7bdcdc06db4bedcb1b0eabe31814036beca8c1af0b1,
+FINAL-077,Conference Paper,10.48550/arXiv.2009.03300,references/77.pdf,d3a7b0f8589f5365ebfd34a3876a9a8b3fde83e0adb9ed19ccf8f0034bb48fc1,
+S01,Journal,https://www.nature.com/articles/s41586-026-10549-w,targeted/S01.txt,8294a73a83ee5c7ba5662080a198053e473df57eeef47f1c02a8d2ac7f422f11,article page
+S02,Conference,https://aclanthology.org/2026.findings-acl.1014/,targeted/S02.txt,b30e10196ff388c19ef2c985be27fffc34df0eaa86669139f502e0fc78de09e9,abstract page
+S03,Conference,https://arxiv.org/abs/2004.03685v3,targeted/fulltext_2026-12-04/2004.03685.pdf,44df042def42c6f18cd0cde3065d68b3e0139c4e477d0a097c48a04f8b681924,full text
+S04,Conference,https://arxiv.org/abs/2305.04388v2,targeted/fulltext_2026-12-04/2305.04388.pdf,f68cfafe59e7acef0f03ec0bdcfe34fb64154db8c354e17b0ee11e0c2c4bb708,full text
+S05,Preprint,https://arxiv.org/abs/2307.13702v1,targeted/fulltext_2026-12-04/2307.13702.pdf,98bd5d514a25af073c382e87e9b230d81c74f024db5c8b5388769dc8e4dcca2c,full text
+S06,Conference,https://arxiv.org/abs/2305.14627v2,targeted/fulltext_2026-12-04/2305.14627.pdf,ac8809fe3ca1d52a413f41ef97afd71c43924944d512c90477ec0c28f2ea3a4d,full text
+S07,Conference,https://arxiv.org/abs/2309.15217v2,targeted/S07.txt,ed205243570adfc41411150088baf07f789c73b4439589d092ab1b5404a65e42,abstract page
+S08,Conference,https://arxiv.org/abs/2311.09476v2,targeted/S08.txt,7d0176c58f3c6f833201fb91345fc8d1181311ca8e15d2f7beb9e244c657dbd8,abstract page
+S09,Conference,https://arxiv.org/abs/2411.06037v3,targeted/S09.txt,b806aee8a70ca02f389de12ab45ab8be55b25132524a6acb603e86b7c9b3c81c,abstract page
+S10,Journal,https://arxiv.org/abs/2211.09110v2,targeted/S10.txt,6bc2ea248c18f39dd7a9298ca061948efc06b451194c782e0e87a0e75deecdad,abstract page
+S11,Conference,https://arxiv.org/abs/2511.04703v1,targeted/S11.txt,bd203cfb95c498fb967e24c3977c353ead9220e146f12744967468e91b22e468,abstract page
+S12,Conference,https://arxiv.org/abs/2303.08896v3,targeted/S12.txt,a1ec8f65b87c875c349fb79a0d02d104ef77800f0603fe4482781c425158f281,abstract page
+S13,Conference,https://arxiv.org/abs/2306.05685v4,targeted/S13.txt,bb50a2a5100e5953f5b84855dabf965bcc1e33789a3d34ca8f1b4caf546ddcff,abstract page
+S14,Preprint,https://arxiv.org/abs/2207.05221v4,targeted/S14.txt,48be68e7e440c295028db449e07a0ccd8c9fbd11d55781725078efa90f2d7474,abstract page

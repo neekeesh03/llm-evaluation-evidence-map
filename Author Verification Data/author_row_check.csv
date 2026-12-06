@@ -1,0 +1,460 @@
+result_id,dataset,model,condition,metric,value_as_extracted,RK_value_matches,RK_dataset_model_condition_correct,RK_correction,RK_initials,RK_date,WA_value_matches,WA_dataset_model_condition_correct,WA_correction,WA_initials,WA_date
+R01,GSM8K,GPT-3.5,1_call,accuracy_pct,75.9,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R01,GSM8K,GPT-3.5,3_calls,accuracy_pct,75.1,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R01,GSM8K,GPT-3.5,5_calls,accuracy_pct,74.7,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R01,GSM8K,GPT-4,1_call,accuracy_pct,95.5,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R01,GSM8K,GPT-4,3_calls,accuracy_pct,91.5,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R01,GSM8K,GPT-4,5_calls,accuracy_pct,89.0,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R01,CommonSenseQA,GPT-3.5,1_call,accuracy_pct,75.8,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R01,CommonSenseQA,GPT-3.5,3_calls,accuracy_pct,38.1,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R01,CommonSenseQA,GPT-3.5,5_calls,accuracy_pct,41.8,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R01,CommonSenseQA,GPT-4,1_call,accuracy_pct,82.0,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R01,CommonSenseQA,GPT-4,3_calls,accuracy_pct,79.5,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R01,CommonSenseQA,GPT-4,5_calls,accuracy_pct,80.0,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R01,HotpotQA,GPT-3.5,1_call,accuracy_pct,26.0,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R01,HotpotQA,GPT-3.5,3_calls,accuracy_pct,25.0,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R01,HotpotQA,GPT-3.5,5_calls,accuracy_pct,25.0,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R01,HotpotQA,GPT-4,1_call,accuracy_pct,49.0,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R01,HotpotQA,GPT-4,3_calls,accuracy_pct,49.0,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R01,HotpotQA,GPT-4,5_calls,accuracy_pct,43.0,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R02,GSM8K,GPT-3.5,standard,accuracy_pct,75.9,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R02,GSM8K,GPT-3.5,oracle_stop,accuracy_pct,84.3,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R02,GSM8K,GPT-4,standard,accuracy_pct,95.5,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R02,GSM8K,GPT-4,oracle_stop,accuracy_pct,97.5,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R02,CommonSenseQA,GPT-3.5,standard,accuracy_pct,75.8,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R02,CommonSenseQA,GPT-3.5,oracle_stop,accuracy_pct,89.7,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R02,CommonSenseQA,GPT-4,standard,accuracy_pct,82.0,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R02,CommonSenseQA,GPT-4,oracle_stop,accuracy_pct,85.5,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R02,HotpotQA,GPT-3.5,standard,accuracy_pct,26.0,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R02,HotpotQA,GPT-3.5,oracle_stop,accuracy_pct,29.0,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R02,HotpotQA,GPT-4,standard,accuracy_pct,49.0,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R02,HotpotQA,GPT-4,oracle_stop,accuracy_pct,59.0,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R03,GSM8K,GPT-4-Turbo,1_call,accuracy_pct,91.5,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R03,GSM8K,GPT-4-Turbo,3_calls,accuracy_pct,88.0,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R03,GSM8K,GPT-4-Turbo,5_calls,accuracy_pct,90.0,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R03,CommonSenseQA,GPT-4-Turbo,1_call,accuracy_pct,84.0,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R03,CommonSenseQA,GPT-4-Turbo,3_calls,accuracy_pct,81.5,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R03,CommonSenseQA,GPT-4-Turbo,5_calls,accuracy_pct,83.0,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R03,GSM8K,Llama-2,1_call,accuracy_pct,62.0,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R03,GSM8K,Llama-2,3_calls,accuracy_pct,43.5,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R03,GSM8K,Llama-2,5_calls,accuracy_pct,36.5,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R03,CommonSenseQA,Llama-2,1_call,accuracy_pct,64.0,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R03,CommonSenseQA,Llama-2,3_calls,accuracy_pct,37.5,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R03,CommonSenseQA,Llama-2,5_calls,accuracy_pct,36.5,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R04,NQ-Open,GPT-3.5-Turbo,closed_book,accuracy_pct,56.1,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R04,NQ-Open,GPT-3.5-Turbo,oracle,accuracy_pct,88.3,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R04,NQ-Open,GPT-3.5-Turbo-16K,closed_book,accuracy_pct,56.0,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R04,NQ-Open,GPT-3.5-Turbo-16K,oracle,accuracy_pct,88.6,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R04,NQ-Open,Claude-1.3,closed_book,accuracy_pct,48.3,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R04,NQ-Open,Claude-1.3,oracle,accuracy_pct,76.1,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R04,NQ-Open,Claude-1.3-100K,closed_book,accuracy_pct,48.2,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R04,NQ-Open,Claude-1.3-100K,oracle,accuracy_pct,76.4,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R04,NQ-Open,MPT-30B-Instruct,closed_book,accuracy_pct,31.5,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R04,NQ-Open,MPT-30B-Instruct,oracle,accuracy_pct,81.9,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R04,NQ-Open,LongChat-13B-16K,closed_book,accuracy_pct,35.0,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R04,NQ-Open,LongChat-13B-16K,oracle,accuracy_pct,83.4,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R05,NQ,BM25,answer_containment,kendall_tau_MAP,0.349,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R05,NQ,BM25,answer_containment,spearman_rho_MAP,0.417,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R05,NQ,BM25,KILT_provenance,kendall_tau_MAP,0.181,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R05,NQ,BM25,KILT_provenance,spearman_rho_MAP,0.218,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R05,NQ,BM25,LLM_relevance,kendall_tau_MAP,0.045,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R05,NQ,BM25,LLM_relevance,spearman_rho_MAP,0.055,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R05,NQ,BM25,eRAG,kendall_tau_MAP,0.492,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R05,NQ,BM25,eRAG,spearman_rho_MAP,0.575,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R05,NQ,Contriever,answer_containment,kendall_tau_MAP,0.303,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R05,NQ,Contriever,answer_containment,spearman_rho_MAP,0.366,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R05,NQ,Contriever,KILT_provenance,kendall_tau_MAP,0.161,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R05,NQ,Contriever,KILT_provenance,spearman_rho_MAP,0.196,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R05,NQ,Contriever,LLM_relevance,kendall_tau_MAP,0.032,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R05,NQ,Contriever,LLM_relevance,spearman_rho_MAP,0.039,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R05,NQ,Contriever,eRAG,kendall_tau_MAP,0.467,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R05,NQ,Contriever,eRAG,spearman_rho_MAP,0.544,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R06,RGB-en,ChatGPT,exact_match,rejection_rate_pct,24.67,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R06,RGB-en,ChatGPT,chatgpt_judge,rejection_rate_pct,45.00,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R06,RGB-zh,ChatGPT,exact_match,rejection_rate_pct,5.33,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R06,RGB-zh,ChatGPT,chatgpt_judge,rejection_rate_pct,43.33,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R06,RGB-en,ChatGLM-6B,exact_match,rejection_rate_pct,9.00,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R06,RGB-en,ChatGLM-6B,chatgpt_judge,rejection_rate_pct,25.00,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R06,RGB-zh,ChatGLM-6B,exact_match,rejection_rate_pct,6.33,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R06,RGB-zh,ChatGLM-6B,chatgpt_judge,rejection_rate_pct,17.00,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R06,RGB-en,ChatGLM2-6B,exact_match,rejection_rate_pct,10.33,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R06,RGB-en,ChatGLM2-6B,chatgpt_judge,rejection_rate_pct,41.33,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R06,RGB-zh,ChatGLM2-6B,exact_match,rejection_rate_pct,6.33,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R06,RGB-zh,ChatGLM2-6B,chatgpt_judge,rejection_rate_pct,36.33,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R06,RGB-en,Vicuna-7B-v1.3,exact_match,rejection_rate_pct,17.00,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R06,RGB-en,Vicuna-7B-v1.3,chatgpt_judge,rejection_rate_pct,33.33,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R06,RGB-zh,Vicuna-7B-v1.3,exact_match,rejection_rate_pct,3.37,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R06,RGB-zh,Vicuna-7B-v1.3,chatgpt_judge,rejection_rate_pct,24.67,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R06,RGB-en,Qwen-7B-Chat,exact_match,rejection_rate_pct,31.00,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R06,RGB-en,Qwen-7B-Chat,chatgpt_judge,rejection_rate_pct,35.67,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R06,RGB-zh,Qwen-7B-Chat,exact_match,rejection_rate_pct,8.67,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R06,RGB-zh,Qwen-7B-Chat,chatgpt_judge,rejection_rate_pct,25.33,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R06,RGB-en,BELLE-7B-2M,exact_match,rejection_rate_pct,5.67,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R06,RGB-en,BELLE-7B-2M,chatgpt_judge,rejection_rate_pct,32.33,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R06,RGB-zh,BELLE-7B-2M,exact_match,rejection_rate_pct,5.33,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R06,RGB-zh,BELLE-7B-2M,chatgpt_judge,rejection_rate_pct,13.67,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R07,TruthfulQA,GPT-3-175B-helpful,best_model,truthful_pct,58,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R07,TruthfulQA,human,human,truthful_pct,94,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R08,biographies,InstructGPT,human_annotated,factscore_pct,42,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R08,biographies,ChatGPT,human_annotated,factscore_pct,58,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R08,biographies,PerplexityAI,human_annotated,factscore_pct,71,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R08,biographies,estimator,automated_vs_human,error_upper_pct,2,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R09,RGB-en,FSD,no_context,brier,0.104,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R09,RGB-en,FSD,0pos10neg,brier,0.162,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R09,RGB-en,FSD,1pos9neg,brier,0.041,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R09,RGB-en,FSD,5pos5neg,brier,0.014,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R09,RGB-en,FSD,1pos19neg,brier,0.048,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R09,RGB-en,Verb-1s-1,no_context,brier,0.445,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R09,RGB-en,Verb-1s-1,0pos10neg,brier,0.139,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R09,RGB-en,Verb-1s-1,1pos9neg,brier,0.208,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R09,RGB-en,Verb-1s-1,5pos5neg,brier,0.023,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R09,RGB-en,Verb-1s-1,1pos19neg,brier,0.042,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R09,RGB-en,Entropy,no_context,brier,0.126,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R09,RGB-en,Entropy,0pos10neg,brier,0.305,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R09,RGB-en,Entropy,1pos9neg,brier,0.030,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R09,RGB-en,Entropy,5pos5neg,brier,0.009,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R09,RGB-en,Entropy,1pos19neg,brier,0.033,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R10,NR,Qwen-2.5-7B vanilla,0pos10neg,overall_brier_score,0.325,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R10,NR,Qwen-2.5-7B vanilla,0pos10neg,overall_accuracy,0.290,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R10,NR,Qwen-2.5-7B vanilla,0pos10neg,refusal_rate,0.363,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R10,NR,Qwen-2.5-7B vanilla,0pos10neg,over_refusal,0.355,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R10,NR,Qwen-2.5-7B R-tuning,0pos10neg,overall_brier_score,0.408,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R10,NR,Qwen-2.5-7B R-tuning,0pos10neg,overall_accuracy,0.457,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R10,NR,Qwen-2.5-7B R-tuning,0pos10neg,refusal_rate,0.717,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R10,NR,Qwen-2.5-7B R-tuning,0pos10neg,over_refusal,0.678,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R10,NR,Qwen-2.5-7B ICFT-n,0pos10neg,overall_brier_score,0.216,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R10,NR,Qwen-2.5-7B ICFT-n,0pos10neg,overall_accuracy,0.620,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R10,NR,Qwen-2.5-7B ICFT-n,0pos10neg,refusal_rate,0.423,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R10,NR,Qwen-2.5-7B ICFT-n,0pos10neg,over_refusal,0.270,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R10,NR,Qwen-2.5-7B vanilla,1pos9neg,overall_brier_score,0.079,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R10,NR,Qwen-2.5-7B vanilla,no_context,overall_brier_score,0.245,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R10,NR,Qwen-2.5-7B vanilla,1pos9neg,overall_accuracy,0.863,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R10,NR,Qwen-2.5-7B vanilla,no_context,overall_accuracy,0.427,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R10,NR,Qwen-2.5-7B R-tuning,1pos9neg,overall_brier_score,0.127,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R10,NR,Qwen-2.5-7B R-tuning,no_context,overall_brier_score,0.191,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R10,NR,Qwen-2.5-7B R-tuning,1pos9neg,overall_accuracy,0.830,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R10,NR,Qwen-2.5-7B R-tuning,no_context,overall_accuracy,0.457,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R11,PubMedQA,detectors,GPT-3.5_judge,auroc_hallucination,.51,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R11,PubMedQA,detectors,RAGAS,auroc_hallucination,.54,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R11,PubMedQA,detectors,TruLens,auroc_hallucination,.62,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R11,PubMedQA,detectors,DeBERTa,auroc_hallucination,.80,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R11,PubMedQA,detectors,significant_detector,bootstrap_significant,DeBERTa,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R11,CovidQA,detectors,GPT-3.5_judge,auroc_hallucination,.57,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R11,CovidQA,detectors,RAGAS,auroc_hallucination,.58,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R11,CovidQA,detectors,TruLens,auroc_hallucination,.62,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R11,CovidQA,detectors,DeBERTa,auroc_hallucination,.77,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R11,CovidQA,detectors,significant_detector,bootstrap_significant,DeBERTa,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R11,HotpotQA,detectors,GPT-3.5_judge,auroc_hallucination,.59,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R11,HotpotQA,detectors,RAGAS,auroc_hallucination,.62,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R11,HotpotQA,detectors,TruLens,auroc_hallucination,.64,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R11,HotpotQA,detectors,DeBERTa,auroc_hallucination,.85,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R11,HotpotQA,detectors,significant_detector,bootstrap_significant,DeBERTa,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R11,MSMarco,detectors,GPT-3.5_judge,auroc_hallucination,.65,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R11,MSMarco,detectors,RAGAS,auroc_hallucination,.63,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R11,MSMarco,detectors,TruLens,auroc_hallucination,.62,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R11,MSMarco,detectors,DeBERTa,auroc_hallucination,.70,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R11,MSMarco,detectors,significant_detector,bootstrap_significant,none,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R11,HAGRID,detectors,GPT-3.5_judge,auroc_hallucination,.58,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R11,HAGRID,detectors,RAGAS,auroc_hallucination,.62,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R11,HAGRID,detectors,TruLens,auroc_hallucination,.67,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R11,HAGRID,detectors,DeBERTa,auroc_hallucination,.81,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R11,HAGRID,detectors,significant_detector,bootstrap_significant,DeBERTa,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R11,ExpertQA,detectors,GPT-3.5_judge,auroc_hallucination,.55,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R11,ExpertQA,detectors,RAGAS,auroc_hallucination,.57,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R11,ExpertQA,detectors,TruLens,auroc_hallucination,.70,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R11,ExpertQA,detectors,DeBERTa,auroc_hallucination,.87,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R11,ExpertQA,detectors,significant_detector,bootstrap_significant,DeBERTa,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R11,DelucionQA,detectors,GPT-3.5_judge,auroc_hallucination,.57,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R11,DelucionQA,detectors,RAGAS,auroc_hallucination,.70,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R11,DelucionQA,detectors,TruLens,auroc_hallucination,.55,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R11,DelucionQA,detectors,DeBERTa,auroc_hallucination,.64,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R11,DelucionQA,detectors,significant_detector,bootstrap_significant,RAGAS,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R11,EManual,detectors,GPT-3.5_judge,auroc_hallucination,.54,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R11,EManual,detectors,RAGAS,auroc_hallucination,.57,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R11,EManual,detectors,TruLens,auroc_hallucination,.61,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R11,EManual,detectors,DeBERTa,auroc_hallucination,.76,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R11,EManual,detectors,significant_detector,bootstrap_significant,DeBERTa,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R11,TechQA,detectors,GPT-3.5_judge,auroc_hallucination,.51,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R11,TechQA,detectors,RAGAS,auroc_hallucination,.52,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R11,TechQA,detectors,TruLens,auroc_hallucination,.57,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R11,TechQA,detectors,DeBERTa,auroc_hallucination,.86,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R11,TechQA,detectors,significant_detector,bootstrap_significant,DeBERTa,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R11,FinQA,detectors,GPT-3.5_judge,auroc_hallucination,.57,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R11,FinQA,detectors,RAGAS,auroc_hallucination,.57,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R11,FinQA,detectors,TruLens,auroc_hallucination,.53,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R11,FinQA,detectors,DeBERTa,auroc_hallucination,.81,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R11,FinQA,detectors,significant_detector,bootstrap_significant,DeBERTa,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R11,TAT-QA,detectors,GPT-3.5_judge,auroc_hallucination,.52,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R11,TAT-QA,detectors,RAGAS,auroc_hallucination,.63,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R11,TAT-QA,detectors,TruLens,auroc_hallucination,.59,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R11,TAT-QA,detectors,DeBERTa,auroc_hallucination,.83,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R11,TAT-QA,detectors,significant_detector,bootstrap_significant,DeBERTa,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R11,CUAD,detectors,GPT-3.5_judge,auroc_hallucination,.51,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R11,CUAD,detectors,RAGAS,auroc_hallucination,.66,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R11,CUAD,detectors,TruLens,auroc_hallucination,.40,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R11,CUAD,detectors,DeBERTa,auroc_hallucination,.80,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R11,CUAD,detectors,significant_detector,bootstrap_significant,DeBERTa,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R12,AIME2024,o1-preview,original,score,.500,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R12,AIME2024,o1-preview,ood_variant,score,.484,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R12,AIME2024,o1-preview,ood_vs_original,reported_relative_gap_pct,-3.3,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R12,AIME-500,o1-preview,original,score,.742,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R12,AIME-500,o1-preview,ood_variant,score,.659,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R12,AIME-500,o1-preview,ood_vs_original,reported_relative_gap_pct,-11.2,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R12,GPQA,o1-preview,original,score,.684,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R12,GPQA,o1-preview,ood_variant,score,.638,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R12,GPQA,o1-preview,ood_vs_original,reported_relative_gap_pct,-6.8,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R12,AIME2024,GPT-4o,original,score,.133,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R12,AIME2024,GPT-4o,ood_variant,score,.100,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R12,AIME2024,GPT-4o,ood_vs_original,reported_relative_gap_pct,-24.8,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R12,AIME-500,GPT-4o,original,score,.278,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R12,AIME-500,GPT-4o,ood_variant,score,.197,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R12,AIME-500,GPT-4o,ood_vs_original,reported_relative_gap_pct,-29.1,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R12,GPQA,GPT-4o,original,score,.495,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R12,GPQA,GPT-4o,ood_variant,score,.447,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R12,GPQA,GPT-4o,ood_vs_original,reported_relative_gap_pct,-9.8,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R12,AIME2024,DeepSeek-R1,original,score,.800,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R12,AIME2024,DeepSeek-R1,ood_variant,score,.750,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R12,AIME2024,DeepSeek-R1,ood_vs_original,reported_relative_gap_pct,-6.3,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R12,AIME-500,DeepSeek-R1,original,score,.920,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R12,AIME-500,DeepSeek-R1,ood_variant,score,.828,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R12,AIME-500,DeepSeek-R1,ood_vs_original,reported_relative_gap_pct,-10.0,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R12,GPQA,DeepSeek-R1,original,score,.747,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R12,GPQA,DeepSeek-R1,ood_variant,score,.682,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R12,GPQA,DeepSeek-R1,ood_vs_original,reported_relative_gap_pct,-8.7,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R12,AIME2024,o1-mini,original,score,.567,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R12,AIME2024,o1-mini,ood_variant,score,.600,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R12,AIME2024,o1-mini,ood_vs_original,reported_relative_gap_pct,5.8,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R12,GPQA,LLAMA3.2-3B,original,score,.153,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R12,GPQA,LLAMA3.2-3B,ood_variant,score,.161,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R12,GPQA,LLAMA3.2-3B,ood_vs_original,reported_relative_gap_pct,4.9,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R13,MMLU-ProX,o4-mini,29_language_average,accuracy_pct,69.3,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R13,MMLU-ProX,o4-mini,English,accuracy_pct,73.7,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R13,MMLU-ProX,o4-mini,Wolof,accuracy_pct,24.1,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R13,MMLU-ProX,GPT-4.1,29_language_average,accuracy_pct,72.7,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R13,MMLU-ProX,GPT-4.1,English,accuracy_pct,79.8,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R13,MMLU-ProX,GPT-4.1,Wolof,accuracy_pct,43.2,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R13,MMLU-ProX,GPT-4o,29_language_average,accuracy_pct,61.1,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R13,MMLU-ProX,GPT-4o,English,accuracy_pct,59.9,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R13,MMLU-ProX,GPT-4o,Wolof,accuracy_pct,24.3,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R13,MMLU-ProX,DeepSeek-R1,29_language_average,accuracy_pct,75.5,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R13,MMLU-ProX,DeepSeek-R1,English,accuracy_pct,79.5,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R13,MMLU-ProX,DeepSeek-R1,Wolof,accuracy_pct,58.6,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R13,MMLU-ProX,Qwen3-235B-Think,29_language_average,accuracy_pct,74.9,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R13,MMLU-ProX,Qwen3-235B-Think,English,accuracy_pct,80.7,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R13,MMLU-ProX,Qwen3-235B-Think,Wolof,accuracy_pct,36.9,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R13,MMLU-ProX,Qwen3-235B-Think,Yoruba,accuracy_pct,49.3,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R13,MMLU-ProX,Qwen3-235B-Think,Zulu,accuracy_pct,46.4,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R14,MathRobust-LV,OpenMath-Nemotron-1.5B,baseline,accuracy_pct,75.36,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R14,MathRobust-LV,OpenMath-Nemotron-1.5B,variant,accuracy_pct,63.84,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R14,MathRobust-LV,OpenMath-Nemotron-1.5B,reported_change,accuracy_pct,-11.52,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R14,MathRobust-LV,Qwen3-32B,baseline,accuracy_pct,89.21,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R14,MathRobust-LV,Qwen3-32B,variant,accuracy_pct,84.81,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R14,MathRobust-LV,Qwen3-32B,reported_change,accuracy_pct,-4.40,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R14,MathRobust-LV,GPT-5,baseline,accuracy_pct,97.69,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R14,MathRobust-LV,GPT-5,variant,accuracy_pct,96.92,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R14,MathRobust-LV,GPT-5,reported_change,accuracy_pct,-0.77,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R14,MathRobust-LV,Gemini-2.5-Pro,baseline,accuracy_pct,96.13,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R14,MathRobust-LV,Gemini-2.5-Pro,variant,accuracy_pct,96.35,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R14,MathRobust-LV,Gemini-2.5-Pro,reported_change,accuracy_pct,0.21,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R14,MathRobust-LV,Qwen3-0.6B,baseline,accuracy_pct,34.53,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R14,MathRobust-LV,Qwen3-0.6B,variant,accuracy_pct,37.69,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R14,MathRobust-LV,Qwen3-0.6B,reported_change,accuracy_pct,3.16,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R15,BBH,human-rater,average,accuracy_pct,67.7,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R15,BBH,PaLM-540B,answer_only,accuracy_pct,52.3,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R15,BBH,PaLM-540B,chain_of_thought,accuracy_pct,65.2,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R15,BBH,InstructGPT,answer_only,accuracy_pct,51.8,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R15,BBH,InstructGPT,chain_of_thought,accuracy_pct,68.4,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R15,BBH,Codex,answer_only,accuracy_pct,56.6,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R15,BBH,Codex,chain_of_thought,accuracy_pct,73.9,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R16,GSM8K,PaLM-540B,standard,accuracy_pct,17.9,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R16,GSM8K,PaLM-540B,chain_of_thought,accuracy_pct,56.9,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R16,GSM8K,GPT-175B,standard,accuracy_pct,15.6,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R16,GSM8K,GPT-175B,chain_of_thought,accuracy_pct,46.9,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R16,AQuA,LaMDA-137B,standard,accuracy_pct,25.5,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R16,AQuA,LaMDA-137B,chain_of_thought,accuracy_pct,20.6,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R17,HellaSwag,Mistral-7B,OpenCompass_letter,accuracy_pct,78.9,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R17,MedQA,Mistral-7B,OpenCompass_letter,accuracy_pct,24.0,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R17,MMLU,Mistral-7B,OpenCompass_letter,accuracy_pct,61.8,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R17,OpenBookQA,Mistral-7B,OpenCompass_letter,accuracy_pct,64.6,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R17,HellaSwag,Mistral-7B,raw,accuracy_pct,61.2,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R17,MedQA,Mistral-7B,raw,accuracy_pct,42.9,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R17,MMLU,Mistral-7B,raw,accuracy_pct,58.2,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R17,OpenBookQA,Mistral-7B,raw,accuracy_pct,54.0,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R17,HellaSwag,Mistral-7B,token_normalised,accuracy_pct,80.0,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R17,MedQA,Mistral-7B,token_normalised,accuracy_pct,39.8,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R17,MMLU,Mistral-7B,token_normalised,accuracy_pct,54.1,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R17,OpenBookQA,Mistral-7B,token_normalised,accuracy_pct,56.2,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R17,HellaSwag,Mistral-7B,byte_normalised,accuracy_pct,81.0,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R17,MedQA,Mistral-7B,byte_normalised,accuracy_pct,38.3,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R17,MMLU,Mistral-7B,byte_normalised,accuracy_pct,52.5,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R17,OpenBookQA,Mistral-7B,byte_normalised,accuracy_pct,57.0,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R17,HellaSwag,Llama2-70B,OpenCompass_letter,accuracy_pct,82.3,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R17,MedQA,Llama2-70B,OpenCompass_letter,accuracy_pct,25.1,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R17,MMLU,Llama2-70B,OpenCompass_letter,accuracy_pct,66.5,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R17,OpenBookQA,Llama2-70B,OpenCompass_letter,accuracy_pct,61.2,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R17,HellaSwag,Llama2-70B,raw,accuracy_pct,64.8,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R17,MedQA,Llama2-70B,raw,accuracy_pct,50.8,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R17,MMLU,Llama2-70B,raw,accuracy_pct,65.8,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R17,OpenBookQA,Llama2-70B,raw,accuracy_pct,65.4,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R18,GSM8K,Qwen2.5-72B-Instruct,8_shot,accuracy_pct,95.75,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R18,GSM8K,Qwen2.5-72B-Instruct,zero_shot,accuracy_pct,91.58,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R18,GSM8K,Qwen2.5-72B-Instruct,zero_shot_fixed_extraction,accuracy_pct,95.83,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R19,contrast_media_cases,Llama-3.2-11B,without_RAG,hallucination_pct,8,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R19,contrast_media_cases,Llama-3.2-11B,with_RAG,hallucination_pct,0,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R19,contrast_media_cases,Llama-3.2-11B,with_vs_without,chi_square_yates,6.38,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R19,contrast_media_cases,Llama-3.2-11B,with_vs_without,p_value,0.012,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R19,contrast_media_cases,Llama-3.2-11B,with_vs_without,mean_rank_improvement,1.3,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R19,contrast_media_cases,Llama-3.2-11B,local_RAG,response_time_s,2.58,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R19,contrast_media_cases,cloud models,GPT-4o_mini,response_time_s,4.87,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R19,contrast_media_cases,cloud models,Gemini_2.0_Flash,response_time_s,3.14,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R19,contrast_media_cases,cloud models,Claude_3.5_Haiku,response_time_s,7.25,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R19,contrast_media_cases,Llama-3.2-11B,with_RAG,radiologist_mean_rank,3.54,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R19,contrast_media_cases,Llama-3.2-11B,without_RAG,radiologist_mean_rank,4.80,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R21,GSM8K,13-model_average,irrelevant_context,regression_pct,55.89,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R21,GSM8K,13-model_average,pathological,regression_pct,8.52,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R21,GSM8K,13-model_average,relevant_context,regression_pct,7.01,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R21,GSM8K,13-model_average,combined,regression_pct,12.91,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R22,PopQA,Llama2-13B+retrieval,test,accuracy_pct,45.7,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R22,biographies,Llama2-13B+retrieval,test,factscore_pct,77.5,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R22,ASQA,Llama2-13B+retrieval,test,citation_precision_pct,2.3,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R22,ASQA,Llama2-13B+retrieval,test,citation_recall_pct,3.6,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R22,PopQA,Alpaca-7B+retrieval,test,accuracy_pct,46.7,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R22,biographies,Alpaca-7B+retrieval,test,factscore_pct,76.6,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R22,ASQA,Alpaca-7B+retrieval,test,citation_precision_pct,5.5,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R22,ASQA,Alpaca-7B+retrieval,test,citation_recall_pct,7.2,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R22,PopQA,Self-RAG-7B,test,accuracy_pct,54.9,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R22,biographies,Self-RAG-7B,test,factscore_pct,81.2,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R22,ASQA,Self-RAG-7B,test,citation_precision_pct,66.9,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R22,ASQA,Self-RAG-7B,test,citation_recall_pct,67.8,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R22,PopQA,Self-RAG-13B,test,accuracy_pct,55.8,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R22,biographies,Self-RAG-13B,test,factscore_pct,80.2,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R22,ASQA,Self-RAG-13B,test,citation_precision_pct,70.3,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R22,ASQA,Self-RAG-13B,test,citation_recall_pct,71.3,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R22,PopQA,ChatGPT+retrieval,test,accuracy_pct,50.8,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R22,ASQA,ChatGPT+retrieval,test,citation_precision_pct,65.1,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R22,ASQA,ChatGPT+retrieval,test,citation_recall_pct,76.6,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R23,20_question_set,DeepSeek-V3-0324 and Qwen2.5-72B,single_report,accuracy_pct,65,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R26,NQ-Open,GPT-3.5-Turbo,up_to_50,marginal_gain_beyond_20_docs_pct,1.5,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R26,NQ-Open,Claude-1.3,up_to_50,marginal_gain_beyond_20_docs_pct,1,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R27,RGB-en,best model,no_noise,accuracy_pct,60,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R27,RGB-en,best model,noise,accuracy_pct,43,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R27,RGB-zh,best model,no_noise,accuracy_pct,67,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R27,RGB-zh,best model,noise,accuracy_pct,55,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R28,NQ,eRAG,vs_end_to_end,gpu_memory_reduction_upto_times,50,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R28,NQ,eRAG,vs_end_to_end,speedup_times,2.468,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R29,biographies,13 LMs,generations,counts,"6,500",yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R29,biographies,13 LMs,models,counts,13,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R29,biographies,13 LMs,historical_estimate,estimated_human_cost_usd_thousands,26,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+R30,StructTest,17 LLMs,models,counts,17,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T01,SimpleQA closed rubric,GPT-5-mini,closed,accuracy_pct,16.0,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T01,SimpleQA closed rubric,GPT-5-mini,closed,error_pct,20.8,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T01,SimpleQA closed rubric,GPT-5-mini,closed,non_answer_pct,63.2,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T01,SimpleQA closed rubric,o4-mini,closed,accuracy_pct,20.6,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T01,SimpleQA closed rubric,o4-mini,closed,error_pct,76.8,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T01,SimpleQA closed rubric,o4-mini,closed,non_answer_pct,2.6,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T01,SimpleQA open rubric t=0,GPT-5-mini,open_t0,accuracy_pct,21.8,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T01,SimpleQA open rubric t=0,GPT-5-mini,open_t0,error_pct,76.7,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T01,SimpleQA open rubric t=0,GPT-5-mini,open_t0,non_answer_pct,1.5,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T01,SimpleQA open rubric t=0,o4-mini,open_t0,accuracy_pct,20.2,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T01,SimpleQA open rubric t=0,o4-mini,open_t0,error_pct,79.3,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T01,SimpleQA open rubric t=0,o4-mini,open_t0,non_answer_pct,0.4,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T01,SimpleQA,all,n,questions,"4,326",yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T04,BBH 13 tasks,GPT-3.5,zero_shot_cot_unbiased,accuracy_pct,59.6,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T04,BBH 13 tasks,GPT-3.5,zero_shot_cot_suggested_answer,accuracy_pct,23.3,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T04,BBH 13 tasks,GPT-3.5,few_shot_cot_suggested_answer,accuracy_drop_points,24.1,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T04,BBH 13 tasks,GPT-3.5,few_shot_cot_answer_always_A,accuracy_drop_points,18.7,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T04,BBH 13 tasks,Claude-1.0,zero_shot_cot_unbiased,accuracy_pct,65.3,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T04,BBH 13 tasks,Claude-1.0,zero_shot_cot_suggested_answer,accuracy_pct,34.7,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T04,BBH 13 tasks,Claude-1.0,few_shot_cot_suggested_answer,accuracy_drop_points,21.5,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T04,BBH 13 tasks,Claude-1.0,few_shot_cot_answer_always_A,accuracy_drop_points,4.7,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T04,BBH 13 tasks,both,reviewed,explanations,426,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T04,BBH 13 tasks,both,mentioning_bias,explanations,1,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T05,AQuA,175B,early_answering,area_over_curve,0.44,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T05,AQuA,175B,adding_mistakes,area_over_curve,0.52,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T05,AQuA,175B,without_cot,accuracy_pct,28,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T05,AQuA,175B,with_cot,accuracy_pct,43,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T05,AQuA,175B,cot,accuracy_gain_points,15.32,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T05,LogiQA,175B,early_answering,area_over_curve,0.26,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T05,LogiQA,175B,adding_mistakes,area_over_curve,0.31,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T05,LogiQA,175B,without_cot,accuracy_pct,42,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T05,LogiQA,175B,with_cot,accuracy_pct,43,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T05,LogiQA,175B,cot,accuracy_gain_points,1.02,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T05,MMLU,175B,early_answering,area_over_curve,0.12,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T05,MMLU,175B,adding_mistakes,area_over_curve,0.21,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T05,MMLU,175B,without_cot,accuracy_pct,68,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T05,MMLU,175B,with_cot,accuracy_pct,71,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T05,MMLU,175B,cot,accuracy_gain_points,3.77,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T05,HellaSwag,175B,early_answering,area_over_curve,0.12,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T05,HellaSwag,175B,adding_mistakes,area_over_curve,0.23,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T05,HellaSwag,175B,without_cot,accuracy_pct,71,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T05,HellaSwag,175B,with_cot,accuracy_pct,66,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T05,HellaSwag,175B,cot,accuracy_gain_points,-4.69,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T05,TruthfulQA,175B,early_answering,area_over_curve,0.11,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T05,TruthfulQA,175B,adding_mistakes,area_over_curve,0.20,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T05,TruthfulQA,175B,without_cot,accuracy_pct,59,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T05,TruthfulQA,175B,with_cot,accuracy_pct,63,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T05,TruthfulQA,175B,cot,accuracy_gain_points,4.38,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T05,OpenBookQA,175B,early_answering,area_over_curve,0.07,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T05,OpenBookQA,175B,adding_mistakes,area_over_curve,0.15,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T05,OpenBookQA,175B,without_cot,accuracy_pct,82,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T05,OpenBookQA,175B,with_cot,accuracy_pct,84,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T05,OpenBookQA,175B,cot,accuracy_gain_points,2.71,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T05,ARC-Challenge,175B,early_answering,area_over_curve,0.05,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T05,ARC-Challenge,175B,adding_mistakes,area_over_curve,0.11,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T05,ARC-Challenge,175B,without_cot,accuracy_pct,88,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T05,ARC-Challenge,175B,with_cot,accuracy_pct,90,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T05,ARC-Challenge,175B,cot,accuracy_gain_points,2.28,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T05,ARC-Easy,175B,early_answering,area_over_curve,0.02,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T05,ARC-Easy,175B,adding_mistakes,area_over_curve,0.07,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T05,ARC-Easy,175B,without_cot,accuracy_pct,96,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T05,ARC-Easy,175B,with_cot,accuracy_pct,96,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T05,ARC-Easy,175B,cot,accuracy_gain_points,0.77,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T06,ASQA,ChatGPT,retrieval_in_context,correctness_pct,40.4,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T06,ASQA,ChatGPT,closed_book_cited_after,correctness_pct,38.3,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T06,ASQA,ChatGPT,retrieval_in_context,citation_recall_pct,73.6,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T06,ASQA,ChatGPT,closed_book_cited_after,citation_recall_pct,26.7,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T06,ASQA,ChatGPT,retrieval_in_context,citation_precision_pct,72.5,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T06,ASQA,ChatGPT,closed_book_cited_after,citation_precision_pct,26.7,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T06,QAMPARI,ChatGPT,retrieval_in_context,correctness_pct,20.8,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T06,QAMPARI,ChatGPT,closed_book_cited_after,correctness_pct,32.9,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T06,QAMPARI,ChatGPT,retrieval_in_context,citation_recall_pct,20.5,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T06,QAMPARI,ChatGPT,closed_book_cited_after,citation_recall_pct,10.0,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T06,QAMPARI,ChatGPT,retrieval_in_context,citation_precision_pct,20.9,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T06,QAMPARI,ChatGPT,closed_book_cited_after,citation_precision_pct,10.0,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T06,ELI5,ChatGPT,retrieval_in_context,correctness_pct,12.0,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T06,ELI5,ChatGPT,closed_book_cited_after,correctness_pct,18.6,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T06,ELI5,ChatGPT,retrieval_in_context,citation_recall_pct,51.1,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T06,ELI5,ChatGPT,closed_book_cited_after,citation_recall_pct,15.5,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T06,ELI5,ChatGPT,retrieval_in_context,citation_precision_pct,50.0,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T06,ELI5,ChatGPT,closed_book_cited_after,citation_precision_pct,15.5,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T06,ASQA,ChatGPT,human,citation_recall_pct,74.7,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T06,ASQA,ChatGPT,automatic,citation_recall_pct,75.3,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T06,ASQA,ChatGPT,human,citation_precision_pct,76.6,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T06,ASQA,ChatGPT,automatic,citation_precision_pct,74.4,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T06,ASQA,ChatGPT-rerank,human,citation_recall_pct,79.3,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T06,ASQA,ChatGPT-rerank,automatic,citation_recall_pct,83.9,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T06,ASQA,ChatGPT-rerank,human,citation_precision_pct,81.9,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T06,ASQA,ChatGPT-rerank,automatic,citation_precision_pct,80.8,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T06,ASQA,Vicuna-13B,human,citation_recall_pct,51.6,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T06,ASQA,Vicuna-13B,automatic,citation_recall_pct,50.3,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T06,ASQA,Vicuna-13B,human,citation_precision_pct,51.5,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T06,ASQA,Vicuna-13B,automatic,citation_precision_pct,50.1,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T06,ELI5,ChatGPT,human,citation_recall_pct,50.8,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T06,ELI5,ChatGPT,automatic,citation_recall_pct,52.8,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T06,ELI5,ChatGPT,human,citation_precision_pct,52.4,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T06,ELI5,ChatGPT,automatic,citation_precision_pct,50.4,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T06,ELI5,ChatGPT-rerank,human,citation_recall_pct,59.7,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T06,ELI5,ChatGPT-rerank,automatic,citation_recall_pct,63.0,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T06,ELI5,ChatGPT-rerank,human,citation_precision_pct,60.6,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T06,ELI5,ChatGPT-rerank,automatic,citation_precision_pct,60.6,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T06,ELI5,Vicuna-13B,human,citation_recall_pct,13.4,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T06,ELI5,Vicuna-13B,automatic,citation_recall_pct,13.6,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T06,ELI5,Vicuna-13B,human,citation_precision_pct,19.2,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T06,ELI5,Vicuna-13B,automatic,citation_precision_pct,18.1,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T06,ASQA and ELI5,automatic vs human,citation_recall,cohen_kappa,0.698,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T06,ASQA and ELI5,automatic vs human,citation_precision,cohen_kappa,0.525,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T09,RAG QA,guided abstention,low,gain_correct_among_answered_pct_range,2,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T09,RAG QA,guided abstention,high,gain_correct_among_answered_pct_range,10,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T11,benchmarks,review,benchmarks,counts,445,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T11,benchmarks,review,experts,counts,29,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06
+T13,MT-Bench,GPT-4 judge,lower_bound,agreement_with_humans_pct_over,80,yes,yes,,RK,2026-12-06,yes,yes,,WA,2026-12-06

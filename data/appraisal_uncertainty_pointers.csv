@@ -1,0 +1,24 @@
+study_id,uncertainty_judgement,recorded_reason,term_hits_in_full_text,note
+FINAL-065,concern,no interval or test beside the tables,,keyword occurrence only; not a judgement and not a verification
+FINAL-076,concern,no interval beside Table 1,± x40,keyword occurrence only; not a judgement and not a verification
+FINAL-016,unclear,significance discussed for some contrasts only,,keyword occurrence only; not a judgement and not a verification
+FINAL-011,concern,no interval; small per-testbed counts,,keyword occurrence only; not a judgement and not a verification
+FINAL-063,adequately reported,standard-error bars,error bar x1; ± x1,keyword occurrence only; not a judgement and not a verification
+FINAL-067,unclear,estimator error given; interval for headline values not extracted,standard deviation x1,keyword occurrence only; not a judgement and not a verification
+FINAL-008,concern,no interval in Tables 1-2,,keyword occurrence only; not a judgement and not a verification
+FINAL-035,adequately reported,bootstrap significance marked,confidence interval x1; bootstrap x1,keyword occurrence only; not a judgement and not a verification
+FINAL-058,concern,no interval; single temperature setting,,keyword occurrence only; not a judgement and not a verification
+FINAL-046,concern,no interval,,keyword occurrence only; not a judgement and not a verification
+FINAL-053,unclear,repeats described for a pilot example only,,keyword occurrence only; not a judgement and not a verification
+FINAL-075,concern,no interval beside averages,,keyword occurrence only; not a judgement and not a verification
+FINAL-062,unclear,seed variation only for some models,± x74; standard deviation x6; bootstrap x1; error bar x1,keyword occurrence only; not a judgement and not a verification
+FINAL-049,concern,no interval,,keyword occurrence only; not a judgement and not a verification
+FINAL-004,concern,"single fixed seed, no dispersion",standard deviation x2,keyword occurrence only; not a judgement and not a verification
+FINAL-025,adequately reported,tests and p values,± x22; p = 0.0 x4; p < 0.0 x4; standard deviation x2,keyword occurrence only; not a judgement and not a verification
+FINAL-047,concern,no interval,bootstrap x38,keyword occurrence only; not a judgement and not a verification
+FINAL-040,concern,single run,,keyword occurrence only; not a judgement and not a verification
+FINAL-074,concern,no interval,,keyword occurrence only; not a judgement and not a verification
+FINAL-050,adequately reported,posterior probabilities and standard errors,± x6; standard error x3; error bar x1,keyword occurrence only; not a judgement and not a verification
+FINAL-052,adequately reported,"hazard ratios, tests and cross-validation reported",standard error x1; bootstrap x1; p < 0.0 x1,keyword occurrence only; not a judgement and not a verification
+FINAL-029,concern,no interval or test,,keyword occurrence only; not a judgement and not a verification
+FINAL-059,unclear,uncertainty not located,bootstrap x1,keyword occurrence only; not a judgement and not a verification

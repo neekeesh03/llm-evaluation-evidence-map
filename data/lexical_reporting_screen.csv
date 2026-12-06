@@ -1,0 +1,78 @@
+study_id,theme,full_text,interval,dispersion,significance_test,repeats_or_seeds,human_labels,agreement_stat,calibration,cost_or_latency,code_link,limitations
+FINAL-001,Factuality/hallucination,yes,0,0,0,0,0,0,0,1,0,1
+FINAL-002,RAG/evidence grounding,yes,0,0,0,0,0,0,1,1,1,1
+FINAL-003,Reasoning,yes,0,0,0,0,0,0,0,1,1,1
+FINAL-004,Reasoning,yes,0,1,1,1,0,0,0,0,1,1
+FINAL-005,Reasoning,yes,1,1,1,0,0,0,0,0,1,1
+FINAL-006,Evaluation,yes,0,1,0,0,1,0,0,1,1,1
+FINAL-007,Factuality/hallucination,yes,0,0,0,0,0,0,0,0,0,1
+FINAL-008,Factuality/hallucination,yes,0,0,0,0,0,0,1,1,1,1
+FINAL-009,Factuality/hallucination,yes,0,0,0,0,0,0,0,1,1,1
+FINAL-010,Factuality/hallucination,yes,0,0,0,0,0,0,0,1,1,1
+FINAL-011,Factuality/hallucination,yes,0,0,0,0,0,0,0,1,1,1
+FINAL-012,Factuality/hallucination,yes,0,0,0,0,1,1,0,0,1,1
+FINAL-013,Factuality/hallucination,yes,0,0,0,0,0,0,0,0,0,1
+FINAL-014,Factuality/hallucination,yes,0,0,1,0,1,0,1,0,0,1
+FINAL-015,Supporting/cross-cutting,yes,0,0,0,0,1,0,0,0,1,1
+FINAL-016,RAG/evidence grounding,yes,0,0,0,0,1,0,0,1,1,1
+FINAL-017,Reasoning,yes,0,0,0,0,1,0,0,1,0,1
+FINAL-018,Supporting/cross-cutting,yes,0,0,0,0,1,0,1,1,1,1
+FINAL-019,Factuality/hallucination,yes,0,1,0,0,0,0,0,0,1,0
+FINAL-020,Factuality/hallucination,yes,0,1,0,0,0,0,0,1,1,1
+FINAL-021,Factuality/hallucination,yes,0,0,1,0,1,0,0,1,1,1
+FINAL-022,Evaluation,yes,0,0,0,0,0,0,0,0,1,1
+FINAL-023,RAG/evidence grounding,yes,0,0,0,0,1,0,0,1,0,1
+FINAL-024,Reasoning,yes,0,0,0,0,0,0,0,0,0,1
+FINAL-025,Factuality/hallucination,yes,0,1,1,0,0,1,0,1,0,1
+FINAL-026,Reasoning,yes,0,0,0,0,0,0,0,1,1,1
+FINAL-027,RAG/evidence grounding,yes,0,0,0,0,0,0,1,1,0,1
+FINAL-028,RAG/evidence grounding,yes,0,0,0,0,0,0,0,1,1,1
+FINAL-029,RAG/evidence grounding,yes,0,0,0,0,0,0,0,0,0,1
+FINAL-030,Reasoning,yes,0,0,0,0,1,0,1,0,0,1
+FINAL-031,Factuality/hallucination,yes,0,0,0,1,1,0,0,1,1,1
+FINAL-032,Background/evolution,yes,0,0,0,0,0,0,0,0,1,0
+FINAL-033,RAG/evidence grounding,yes,0,0,0,0,0,0,0,1,1,1
+FINAL-034,RAG/evidence grounding,yes,0,0,0,0,0,0,0,1,1,1
+FINAL-035,Evaluation,yes,1,0,0,0,1,0,0,0,1,1
+FINAL-036,Reasoning,yes,0,0,0,1,0,0,0,1,1,1
+FINAL-037,RAG/evidence grounding,yes,0,0,0,0,0,0,0,1,0,1
+FINAL-038,RAG/evidence grounding,yes,0,1,0,0,0,0,0,0,1,0
+FINAL-039,Reasoning,yes,0,0,1,0,0,0,0,0,1,1
+FINAL-040,Reasoning,yes,0,0,0,0,0,0,1,1,1,1
+FINAL-041,RAG/evidence grounding,yes,0,0,1,0,0,0,0,1,1,1
+FINAL-042,Reasoning,yes,0,0,1,0,1,0,0,0,1,0
+FINAL-043,RAG/evidence grounding,no_(local_file_is_a_different_paper),NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+FINAL-044,Reasoning,yes,0,1,0,0,0,0,0,0,1,1
+FINAL-045,Reasoning,yes,0,0,0,0,0,0,0,0,0,1
+FINAL-046,Evaluation,yes,0,0,0,0,1,0,0,1,0,1
+FINAL-047,Evaluation,yes,0,0,0,0,1,0,1,0,1,1
+FINAL-048,Evaluation,yes,0,0,1,0,0,0,0,0,0,1
+FINAL-049,Evaluation,yes,0,0,0,0,0,0,1,0,0,1
+FINAL-050,Evaluation,yes,0,1,0,1,0,0,1,0,0,1
+FINAL-051,Reasoning,yes,0,0,0,1,0,0,0,1,1,0
+FINAL-052,Evaluation,yes,0,1,1,0,0,0,1,0,0,1
+FINAL-053,Reasoning,yes,0,0,0,1,0,0,1,0,1,1
+FINAL-054,Reasoning,yes,0,1,0,0,0,0,0,0,1,1
+FINAL-055,Evaluation,yes,1,1,0,0,0,0,0,0,1,0
+FINAL-056,Evaluation,yes,0,0,0,0,0,0,0,0,1,1
+FINAL-057,Reasoning,yes,0,0,0,0,1,0,0,0,1,1
+FINAL-058,Evaluation,yes,0,0,0,0,1,0,0,1,1,1
+FINAL-059,Evaluation,yes,0,0,0,0,1,0,0,0,1,1
+FINAL-060,RAG/evidence grounding,yes,0,0,0,0,0,0,1,0,1,1
+FINAL-061,RAG/evidence grounding,yes,0,0,0,0,0,0,0,0,1,1
+FINAL-062,Reasoning,yes,1,1,0,1,1,0,1,1,1,1
+FINAL-063,Factuality/hallucination,yes,1,1,0,0,1,0,1,0,1,1
+FINAL-064,RAG/evidence grounding,yes,0,0,0,0,1,0,0,0,1,0
+FINAL-065,Reasoning,yes,0,0,0,0,0,0,0,1,0,1
+FINAL-066,Background/evolution,yes,0,0,0,0,0,0,0,1,1,0
+FINAL-067,Factuality/hallucination,yes,0,1,0,0,1,0,0,1,1,1
+FINAL-068,Background/evolution,yes,0,1,1,0,1,0,1,1,1,1
+FINAL-069,Reasoning,yes,1,0,0,1,0,0,0,0,0,0
+FINAL-070,Factuality/hallucination,yes,0,0,0,0,1,0,1,1,0,1
+FINAL-071,Evaluation,yes,0,0,0,0,1,0,0,0,1,1
+FINAL-072,Supporting/cross-cutting,yes,1,1,0,0,1,1,1,1,1,1
+FINAL-073,Background/evolution,yes,0,0,0,1,0,0,0,1,0,1
+FINAL-074,RAG/evidence grounding,yes,0,0,0,0,1,0,0,1,1,0
+FINAL-075,Evaluation,yes,0,0,0,0,1,0,1,1,1,1
+FINAL-076,RAG/evidence grounding,yes,0,1,0,0,0,0,0,1,1,0
+FINAL-077,Evaluation,yes,0,0,0,0,0,0,1,0,1,1

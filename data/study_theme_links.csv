@@ -1,0 +1,123 @@
+study_id,theme,link
+FINAL-001,Factuality/hallucination,primary
+FINAL-001,Evidence use,secondary
+FINAL-002,RAG/evidence grounding,primary
+FINAL-003,Reasoning,primary
+FINAL-003,Evidence use,secondary
+FINAL-004,Reasoning,primary
+FINAL-005,Reasoning,primary
+FINAL-006,Evaluation,primary
+FINAL-006,Cross-context reliability,secondary
+FINAL-006,Reasoning,secondary
+FINAL-007,Factuality/hallucination,primary
+FINAL-007,Cross-context/mitigation,secondary
+FINAL-008,Factuality/hallucination,primary
+FINAL-008,Evidence use,secondary
+FINAL-009,Factuality/hallucination,primary
+FINAL-009,Evidence use,secondary
+FINAL-010,Factuality/hallucination,primary
+FINAL-010,Evidence use,secondary
+FINAL-011,Factuality/hallucination,primary
+FINAL-011,Evidence use,secondary
+FINAL-012,Factuality/hallucination,primary
+FINAL-012,Cross-context/mitigation,secondary
+FINAL-013,Factuality/hallucination,primary
+FINAL-013,Evidence use,secondary
+FINAL-014,Factuality/hallucination,primary
+FINAL-014,Cross-context/mitigation,secondary
+FINAL-015,Supporting/cross-cutting,primary
+FINAL-015,Cross-cutting context,secondary
+FINAL-016,RAG/evidence grounding,primary
+FINAL-017,Reasoning,primary
+FINAL-018,Supporting/cross-cutting,primary
+FINAL-018,Cross-cutting context,secondary
+FINAL-019,Factuality/hallucination,primary
+FINAL-019,Evidence use,secondary
+FINAL-020,Factuality/hallucination,primary
+FINAL-020,Evidence use,secondary
+FINAL-021,Factuality/hallucination,primary
+FINAL-021,Evidence use,secondary
+FINAL-022,Evaluation,primary
+FINAL-023,RAG/evidence grounding,primary
+FINAL-023,Traceability/structured evidence,secondary
+FINAL-024,Reasoning,primary
+FINAL-025,Factuality/hallucination,primary
+FINAL-025,Evidence use,secondary
+FINAL-026,Reasoning,primary
+FINAL-026,Evidence use,secondary
+FINAL-027,RAG/evidence grounding,primary
+FINAL-028,RAG/evidence grounding,primary
+FINAL-029,RAG/evidence grounding,primary
+FINAL-030,Reasoning,primary
+FINAL-031,Factuality/hallucination,primary
+FINAL-031,Evidence use,secondary
+FINAL-032,Background/evolution,primary
+FINAL-032,Capability infrastructure,secondary
+FINAL-033,RAG/evidence grounding,primary
+FINAL-033,Traceability/structured evidence,secondary
+FINAL-034,RAG/evidence grounding,primary
+FINAL-034,Traceability/structured evidence,secondary
+FINAL-035,Evaluation,primary
+FINAL-035,Evidence use,secondary
+FINAL-036,Reasoning,primary
+FINAL-037,RAG/evidence grounding,primary
+FINAL-038,RAG/evidence grounding,primary
+FINAL-038,Traceability/structured evidence,secondary
+FINAL-039,Reasoning,primary
+FINAL-040,Reasoning,primary
+FINAL-040,Stress conditions,secondary
+FINAL-041,RAG/evidence grounding,primary
+FINAL-041,Traceability/structured evidence,secondary
+FINAL-042,Reasoning,primary
+FINAL-042,Stress conditions,secondary
+FINAL-042,Evaluation validity,secondary
+FINAL-043,RAG/evidence grounding,primary
+FINAL-043,Calibration/factual grounding,secondary
+FINAL-044,Reasoning,primary
+FINAL-045,Reasoning,primary
+FINAL-046,Evaluation,primary
+FINAL-046,Cross-context reliability,secondary
+FINAL-047,Evaluation,primary
+FINAL-048,Evaluation,primary
+FINAL-048,Cross-context reliability,secondary
+FINAL-049,Evaluation,primary
+FINAL-050,Evaluation,primary
+FINAL-051,Reasoning,primary
+FINAL-052,Evaluation,primary
+FINAL-053,Reasoning,primary
+FINAL-053,Stress conditions,secondary
+FINAL-053,Evaluation validity,secondary
+FINAL-054,Reasoning,primary
+FINAL-055,Evaluation,primary
+FINAL-055,Reasoning,secondary
+FINAL-056,Evaluation,primary
+FINAL-056,Reasoning,secondary
+FINAL-057,Reasoning,primary
+FINAL-058,Evaluation,primary
+FINAL-058,Reasoning,secondary
+FINAL-059,Evaluation,primary
+FINAL-059,Reasoning,secondary
+FINAL-060,RAG/evidence grounding,primary
+FINAL-060,Calibration/factual grounding,secondary
+FINAL-061,RAG/evidence grounding,primary
+FINAL-062,Reasoning,primary
+FINAL-063,Factuality/hallucination,primary
+FINAL-064,RAG/evidence grounding,primary
+FINAL-065,Reasoning,primary
+FINAL-066,Background/evolution,primary
+FINAL-066,Capability infrastructure,secondary
+FINAL-067,Factuality/hallucination,primary
+FINAL-068,Background/evolution,primary
+FINAL-068,Capability infrastructure,secondary
+FINAL-069,Reasoning,primary
+FINAL-069,Stress conditions,secondary
+FINAL-070,Factuality/hallucination,primary
+FINAL-071,Evaluation,primary
+FINAL-072,Supporting/cross-cutting,primary
+FINAL-072,Cross-cutting context,secondary
+FINAL-073,Background/evolution,primary
+FINAL-073,Capability infrastructure,secondary
+FINAL-074,RAG/evidence grounding,primary
+FINAL-075,Evaluation,primary
+FINAL-076,RAG/evidence grounding,primary
+FINAL-077,Evaluation,primary

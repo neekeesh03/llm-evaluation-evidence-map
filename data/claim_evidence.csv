@@ -1,0 +1,34 @@
+claim_id,evidence_id,study_id,set,publication_form,support_code,alternative_code,comparison_control_concern,access,reason
+C1,T04,S04,T,Conference,direct,direct,no,full text,manipulates prompt features and compares answers with explanations
+C1,T05,S05,T,Preprint,direct,direct,no,full text,intervenes on chains of thought and reports answer dependence beside accuracy on the same tasks
+C1,T03,S03,T,Conference,conceptual,conceptual,no,full text,defines faithfulness separately from plausibility and task success
+C1,S02,S02,T,Conference,indirect,direct,no,abstract only,perturbation-based faithfulness estimate used for selection (abstract level)
+C1,R01,FINAL-065,H77,Conference Paper,indirect,indirect,no,yes,self-correction changes outcomes; trace dependence not measured
+C1,R15,FINAL-075,H77,Conference Paper,indirect,indirect,no,yes,prompting gain without a faithfulness measurement
+C1,R16,FINAL-062,H77,Conference Paper,indirect,indirect,no,yes,prompting gain without a faithfulness measurement
+C2,R22,FINAL-074,H77,Conference Paper,direct,indirect,no,yes,"factual-precision and citation-support scores reported for the same systems, on different tasks"
+C2,T06,S06,T,Conference,direct,indirect,no,full text,same questions: closed-book answers cited afterwards scored higher on correctness than the retrieval pipeline on two of three datasets and lower on citation recall on all three; stricter reading: the two scores count different units and the closed-book citations were added post hoc
+C2,R11,FINAL-035,H77,Preprint,indirect,indirect,no,yes,detects unsupported responses; correctness not jointly reported in the table
+C2,R08,FINAL-067,H77,Conference Paper,indirect,indirect,no,yes,"precision against an external knowledge source, not supplied source"
+C2,R07,FINAL-063,H77,Conference Paper,indirect,indirect,no,yes,truthfulness without supplied sources
+C3,R05,FINAL-016,H77,Journal Article,direct,direct,no,yes,relevance labels and downstream performance jointly measured
+C3,T09,S09,T,Conference,direct,direct,no,abstract only,sufficiency labelled and behaviour measured (abstract level)
+C3,R04,FINAL-076,H77,Journal Article,direct,indirect,no,yes,answer-bearing context position changes measured use
+C3,R06,FINAL-011,H77,Journal Article,indirect,indirect,no,yes,behaviour with only noise documents
+C3,R09,FINAL-008,H77,Preprint,indirect,indirect,no,yes,calibration under controlled positive and negative documents
+C3,R21,FINAL-040,H77,Preprint,indirect,indirect,no,yes,irrelevant context harms answers
+C3,R19,FINAL-025,H77,Journal Article,contrary-conditional,contrary-conditional,no,yes,in a narrow curated setting adding retrieval improved outcomes
+C4,R17,FINAL-049,H77,Preprint,direct,direct,no,yes,"same models and items, different scoring rules, different results and an order reversal"
+C4,R18,FINAL-004,H77,Preprint,direct,direct,no,yes,answer-extraction rule changes measured accuracy
+C4,R06,FINAL-011,H77,Journal Article,direct,direct,no,yes,"same outputs, two scorers, different rejection rates"
+C4,T01,S01,T,Journal,direct,direct,no,article text,rubric changes the ranking incentive between errors and abstention
+C4,R12,FINAL-058,H77,Preprint,direct,indirect,no,yes,paired perturbed variants lower several scores; difficulty is a competing explanation
+C4,R14,FINAL-053,H77,Preprint,direct,direct,no,yes,"paired wording variants, model-dependent changes"
+C4,R13,FINAL-046,H77,Preprint,indirect,direct,no,yes,language transfer changes scores; translation is part of the protocol
+C4,T11,S11,T,Conference,indirect,indirect,no,abstract only,review of construct-validity weaknesses
+C4,R23,FINAL-050,H77,Preprint,indirect,indirect,no,yes,small-sample uncertainty hidden by point scores
+C4,R14,FINAL-053,H77,Preprint,contrary-conditional,contrary-conditional,no,yes,some models were stable or improved on variants
+C5,T03,S03,T,Conference,conceptual,conceptual,no,full text,separating evidence targets has definitional precedent
+C6,NONE,NONE,NA,NA,not assessable,not assessable,no,NA,no study of analysts using the workflow exists or was run
+C7,LEXICAL,LEXICAL,NA,NA,indirect,indirect,no,NA,automated term-occurrence screen over corpus full texts; not an adequacy judgement
+C8,U2,U2,NA,NA,contrary-conditional,contrary-conditional,no,NA,version-2 coverage audit shows low known-item recovery; claim withdrawn

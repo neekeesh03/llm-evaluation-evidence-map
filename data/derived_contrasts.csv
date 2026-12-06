@@ -1,0 +1,20 @@
+derived_id,from_result,description,value
+D01,R01,cells (of 6) where accuracy at 3 calls is below 1 call,5
+D02,R01,"largest drop at 3 calls, percentage points (GPT-3.5 CommonSenseQA)",37.7
+D03,R01,cells (of 6) where accuracy at 5 calls is below 1 call,6
+D04,R04,"smallest oracle minus closed-book gain, points",27.8
+D05,R04,"largest oracle minus closed-book gain, points",50.4
+D06,R06,"smallest judge minus exact-match rejection difference, points",4.67
+D07,R06,"largest judge minus exact-match rejection difference, points",38.00
+D08,R06,model-language cells (of 12) where judge rate exceeds exact-match rate,12
+D09,R17,"Mistral-7B MedQA accuracy range across scoring rules, points",18.9
+D10,R18,"zero-shot accuracy gain from fixing answer extraction, points",4.25
+D11,R22,citation precision ratio Self-RAG-13B / Llama2-13B+retrieval,30.6
+D12,R22,"biography factual-precision difference Self-RAG-13B minus Llama2-13B+retrieval, points",2.7
+D13,R11,RAGBench subsets (of 12) where the fine-tuned encoder is the significant best,10
+D14,R13,"DeepSeek-R1 English minus Wolof, points",20.9
+D15,R13,"o4-mini English minus Wolof, points",49.6
+D16,R15,"PaLM-540B chain-of-thought gain on BBH, points",12.9
+D17,T01,"o4-mini minus GPT-5-mini accuracy, closed rubric, points",4.6
+D18,T01,"o4-mini minus GPT-5-mini error rate, closed rubric, points",56.0
+D19,R19,"exact two-sided 95% upper limit, percent, for 0 hallucinations in 100 cases if cases are independent",3.6

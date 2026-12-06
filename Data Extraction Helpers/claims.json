@@ -1,0 +1,10 @@
+{
+ "C1": "Correct outcomes do not establish that a displayed reasoning trace is faithful.",
+ "C2": "Factual correctness is separable from support by the supplied source.",
+ "C3": "Retrieval relevance does not establish evidence sufficiency or utilisation.",
+ "C4": "A stable or high score does not establish validity outside its protocol.",
+ "C5": "Three relation targets plus validity form a useful organisation.",
+ "C6": "A claim-centred workflow helps analysts choose additional validation.",
+ "C7": "Reporting gaps recur across the four domains of the mapped corpus.",
+ "C8": "The mapped corpus reflects the state of the literature."
+}

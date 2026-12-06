@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this package, please cite it as below."
+title: "Data and code for: From Capability Signals to Evidence-Bounded Claims: A Critical Integrative Review and Evidence Map of Large Language Model Evaluation Methods"
+version: 1.0.0
+date-released: 2026-12-06
+license:
+  - MIT
+  - CC-BY-4.0
+authors:
+  - family-names: Lagun
+    given-names: Nikesh
+    affiliation: Beihang University
+  - family-names: Kumar
+    given-names: Rajesh
+    affiliation: Beihang University
+  - family-names: Budha
+    given-names: Kushal
+    affiliation: Beihang University
+  - family-names: Ali
+    given-names: Waqar
+    affiliation: Wenzhou-Kean University

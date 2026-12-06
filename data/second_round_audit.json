@@ -1,0 +1,64 @@
+{
+ "h77_n": 77,
+ "h77_eligible_recorded": 69,
+ "h77_background_or_unverified": 8,
+ "rederived_agrees": 76,
+ "rederived_disagrees": 1,
+ "s09_recoded_full_text": {
+  "C1": 2,
+  "C2": 1,
+  "C3": 3,
+  "C4": 5
+ },
+ "role_sensitivity": {
+  "C1": {
+   "direct": 2,
+   "direct_without_method_or_background_records": 2,
+   "and_full_text_only": 2,
+   "dropped": []
+  },
+  "C2": {
+   "direct": 2,
+   "direct_without_method_or_background_records": 1,
+   "and_full_text_only": 1,
+   "dropped": [
+    "FINAL-074"
+   ]
+  },
+  "C3": {
+   "direct": 3,
+   "direct_without_method_or_background_records": 3,
+   "and_full_text_only": 2,
+   "dropped": []
+  },
+  "C4": {
+   "direct": 6,
+   "direct_without_method_or_background_records": 5,
+   "and_full_text_only": 5,
+   "dropped": [
+    "FINAL-004"
+   ]
+  }
+ },
+ "contrary": {
+  "queries": 8,
+  "records_returned": 132,
+  "unique_records": 129,
+  "abstracts_read": 14,
+  "contrary_or_conditional": 5,
+  "consistent": 4,
+  "neutral": 5,
+  "claims_with_contrary_or_conditional": [
+   "C1",
+   "C3",
+   "C4"
+  ]
+ },
+ "census": {
+  "groups_with_two_or_more_conditions": 92,
+  "condition_pairs": 191,
+  "result_groups_with_pairs": 19,
+  "median_abs_difference": 8.4,
+  "max_abs_difference": 98.5
+ }
+}

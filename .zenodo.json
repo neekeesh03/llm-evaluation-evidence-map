@@ -1,0 +1,32 @@
+{
+ "title": "Data and code for: From Capability Signals to Evidence-Bounded Claims: A Critical Integrative Review and Evidence Map of Large Language Model Evaluation Methods",
+ "upload_type": "dataset",
+ "version": "1.0.0",
+ "publication_date": "2026-12-06",
+ "license": "cc-by-4.0",
+ "description": "Search records, relational tables with page locators, appraisal, relation codes, robustness outputs, protocol and analysis code for the review. Nikesh Lagun and Rajesh Kumar contributed equally. Data CC BY 4.0; code MIT; third-party material excluded as listed in LICENSE-DATA.md.",
+ "creators": [
+  {
+   "name": "Lagun, Nikesh",
+   "affiliation": "Beihang University"
+  },
+  {
+   "name": "Kumar, Rajesh",
+   "affiliation": "Beihang University"
+  },
+  {
+   "name": "Budha, Kushal",
+   "affiliation": "Beihang University"
+  },
+  {
+   "name": "Ali, Waqar",
+   "affiliation": "Wenzhou-Kean University"
+  }
+ ],
+ "keywords": [
+  "large language models",
+  "evaluation",
+  "evidence map",
+  "critical review"
+ ]
+}

@@ -1,0 +1,9 @@
+[
+ "Background/evolution",
+ "Evaluation",
+ "Factuality/hallucination",
+ "RAG/evidence grounding",
+ "Reasoning",
+ "Supporting/cross-cutting",
+ "targeted"
+]

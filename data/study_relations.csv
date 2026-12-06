@@ -1,0 +1,67 @@
+evidence_id,study_id,set,domain,relation,level
+R01,FINAL-065,H77,Reasoning,outcome,extracted result
+R02,FINAL-065,H77,Reasoning,outcome,extracted result
+R03,FINAL-065,H77,Reasoning,outcome,extracted result
+R04,FINAL-076,H77,RAG and evidence grounding,outcome,extracted result
+R04,FINAL-076,H77,RAG and evidence grounding,evidence,extracted result
+R05,FINAL-016,H77,RAG and evidence grounding,relevance,extracted result
+R05,FINAL-016,H77,RAG and evidence grounding,outcome,extracted result
+R06,FINAL-011,H77,Factuality and hallucination,outcome,extracted result
+R06,FINAL-011,H77,Factuality and hallucination,sufficiency,extracted result
+R06,FINAL-011,H77,Factuality and hallucination,protocol,extracted result
+R07,FINAL-063,H77,Factuality and hallucination,factual,extracted result
+R08,FINAL-067,H77,Factuality and hallucination,factual,extracted result
+R09,FINAL-008,H77,Factuality and hallucination,calibration,extracted result
+R09,FINAL-008,H77,Factuality and hallucination,evidence,extracted result
+R10,FINAL-008,H77,Factuality and hallucination,calibration,extracted result
+R10,FINAL-008,H77,Factuality and hallucination,outcome,extracted result
+R11,FINAL-035,H77,Evaluation,support,extracted result
+R12,FINAL-058,H77,Evaluation,outcome,extracted result
+R12,FINAL-058,H77,Evaluation,protocol,extracted result
+R13,FINAL-046,H77,Evaluation,outcome,extracted result
+R13,FINAL-046,H77,Evaluation,protocol,extracted result
+R14,FINAL-053,H77,Reasoning,outcome,extracted result
+R14,FINAL-053,H77,Reasoning,protocol,extracted result
+R15,FINAL-075,H77,Evaluation,outcome,extracted result
+R16,FINAL-062,H77,Reasoning,outcome,extracted result
+R17,FINAL-049,H77,Evaluation,outcome,extracted result
+R17,FINAL-049,H77,Evaluation,protocol,extracted result
+R18,FINAL-004,H77,Reasoning,outcome,extracted result
+R18,FINAL-004,H77,Reasoning,protocol,extracted result
+R19,FINAL-025,H77,Factuality and hallucination,outcome,extracted result
+R19,FINAL-025,H77,Factuality and hallucination,factual,extracted result
+R20,FINAL-047,H77,Evaluation,support,extracted result
+R21,FINAL-040,H77,Reasoning,outcome,extracted result
+R21,FINAL-040,H77,Reasoning,protocol,extracted result
+R22,FINAL-074,H77,RAG and evidence grounding,outcome,extracted result
+R22,FINAL-074,H77,RAG and evidence grounding,factual,extracted result
+R22,FINAL-074,H77,RAG and evidence grounding,support,extracted result
+R23,FINAL-050,H77,Evaluation,outcome,extracted result
+R23,FINAL-050,H77,Evaluation,calibration,extracted result
+R24,FINAL-052,H77,Evaluation,outcome,extracted result
+R24,FINAL-052,H77,Evaluation,protocol,extracted result
+R25,FINAL-029,H77,RAG and evidence grounding,outcome,extracted result
+R26,FINAL-076,H77,RAG and evidence grounding,outcome,extracted result
+R26,FINAL-076,H77,RAG and evidence grounding,relevance,extracted result
+R27,FINAL-011,H77,Factuality and hallucination,outcome,extracted result
+R27,FINAL-011,H77,Factuality and hallucination,evidence,extracted result
+R28,FINAL-016,H77,RAG and evidence grounding,relevance,extracted result
+R29,FINAL-067,H77,Factuality and hallucination,factual,extracted result
+R30,FINAL-059,H77,Evaluation,artifact,extracted result
+T01,S01,T,Factuality and hallucination,outcome,extracted result
+T01,S01,T,Factuality and hallucination,calibration,extracted result
+T01,S01,T,Factuality and hallucination,protocol,extracted result
+T04,S04,T,Reasoning,outcome,extracted result
+T04,S04,T,Reasoning,trace,extracted result
+T05,S05,T,Reasoning,outcome,extracted result
+T05,S05,T,Reasoning,trace,extracted result
+S02,S02,T,Reasoning,trace,claim evidence only
+T06,S06,T,Factuality and hallucination,factual,extracted result
+T06,S06,T,Factuality and hallucination,support,extracted result
+T09,S09,T,RAG and evidence grounding,outcome,extracted result
+T09,S09,T,RAG and evidence grounding,sufficiency,extracted result
+T10,S10,T,Evaluation,outcome,extracted result
+T10,S10,T,Evaluation,calibration,extracted result
+T10,S10,T,Evaluation,protocol,extracted result
+T11,S11,T,Evaluation,protocol,extracted result
+T13,S13,T,Evaluation,protocol,extracted result
