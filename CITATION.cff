@@ -2,6 +2,8 @@ cff-version: 1.2.0
 message: "If you use this package, please cite it as below."
 title: "Data and code for: From Capability Signals to Evidence-Bounded Claims: A Critical Integrative Review and Evidence Map of Large Language Model Evaluation Methods"
 version: 1.0.0
+doi: 10.5281/zenodo.24896327
+repository-code: "https://github.com/neekeesh03/llm-evaluation-evidence-map"
 date-released: 2026-12-06
 license:
   - MIT
